@@ -1,0 +1,965 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pharmazie-pruefungstermine//LFU-online Scraper//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Prüfungen Master Pharmaceutical Sciences
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Prüfungen und Anmeldeschlüsse\, automatisch aus LFU:online
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a44843bcdf3e5e5f386c@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261103T100000
+DTEND;TZID=Europe/Vienna:20261103T120000
+SUMMARY:Prüfung: VO Vom medizinischen Bedarf zum zugelassenen Medikament
+DESCRIPTION:LV-Nr. 740810\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 
+ 5 SSt.)\nOLAT Online Test 1\nAnmeldung: 13.10.2026 00:00 – 30.10.2026 23
+ :59\nPrüfer/in: Ahlijanian M.\, Kirchlechner T.\, Laslop A.\, Striessnig 
+ J.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W
+ &lvnr_id_in=740810
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740810
+CATEGORIES:Prüfung
+LOCATION:OpenOLAT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Vom medizinischen Bedarf zum zugelassenen M
+ edikament
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2d9850c0868857502666@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261030T234400
+DTEND;TZID=Europe/Vienna:20261030T235900
+SUMMARY:Anmeldeschluss: VO Vom medizinischen Bedarf zum zugelassenen Medika
+ ment (Prüfung am 03.11.2026)
+DESCRIPTION:Anmeldung möglich ab 13.10.2026 00:00 bis 30.10.2026 23:59 Uhr
+ \nLV-Nr. 740810\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 5 SSt.)\n
+ OLAT Online Test 1\nAnmeldung: 13.10.2026 00:00 – 30.10.2026 23:59\nPrü
+ fer/in: Ahlijanian M.\, Kirchlechner T.\, Laslop A.\, Striessnig J.\nhttps
+ ://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_
+ in=740810
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740810
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Vom medizinischen Bedarf zum zugelassenen Med
+ ikament endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Vom medizinischen Bedarf zum zugelassenen Med
+ ikament endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f022e325e170577b0b5c@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261118T100000
+DTEND;TZID=Europe/Vienna:20261118T120000
+SUMMARY:Prüfung: VO Vom medizinischen Bedarf zum zugelassenen Medikament
+DESCRIPTION:LV-Nr. 740810\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 
+ 5 SSt.)\nOLAT Online Test 2\nAnmeldung: 03.11.2026 12:00 – 16.11.2026 23
+ :59\nPrüfer/in: Ahlijanian M.\, Kirchlechner T.\, Laslop A.\, Striessnig 
+ J.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W
+ &lvnr_id_in=740810
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740810
+CATEGORIES:Prüfung
+LOCATION:OpenOLAT Online
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Vom medizinischen Bedarf zum zugelassenen M
+ edikament
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ccc17c13d0d7c631d98d@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261116T234400
+DTEND;TZID=Europe/Vienna:20261116T235900
+SUMMARY:Anmeldeschluss: VO Vom medizinischen Bedarf zum zugelassenen Medika
+ ment (Prüfung am 18.11.2026)
+DESCRIPTION:Anmeldung möglich ab 03.11.2026 12:00 bis 16.11.2026 23:59 Uhr
+ \nLV-Nr. 740810\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 5 SSt.)\n
+ OLAT Online Test 2\nAnmeldung: 03.11.2026 12:00 – 16.11.2026 23:59\nPrü
+ fer/in: Ahlijanian M.\, Kirchlechner T.\, Laslop A.\, Striessnig J.\nhttps
+ ://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_
+ in=740810
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740810
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Vom medizinischen Bedarf zum zugelassenen Med
+ ikament endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Vom medizinischen Bedarf zum zugelassenen Med
+ ikament endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f4f8edc598cd1912926@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261110T083000
+DTEND;TZID=Europe/Vienna:20261110T103000
+SUMMARY:Prüfung: VO Ausgewählte Themen zu naturwissenschaftlichen Grundla
+ gen: Pharmacology
+DESCRIPTION:LV-Nr. 740811\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 
+ 5 SSt.)\nExam 1.\nAnmeldung: 20.10.2026 00:00 – 06.11.2026 23:59\nPrüfe
+ r/in: Schwarzer C.\, Striessnig J.\nhttps://lfuonline.uibk.ac.at/public/lf
+ uonline_lv.details?sem_id_in=26W&lvnr_id_in=740811
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740811
+CATEGORIES:Prüfung
+LOCATION:L.03.121
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Ausgewählte Themen zu naturwissenschaftlic
+ hen Grundlagen: Pharmacology
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:221bb00f2e0c89a97bc1@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261106T234400
+DTEND;TZID=Europe/Vienna:20261106T235900
+SUMMARY:Anmeldeschluss: VO Ausgewählte Themen zu naturwissenschaftlichen G
+ rundlagen: Pharmacology (Prüfung am 10.11.2026)
+DESCRIPTION:Anmeldung möglich ab 20.10.2026 00:00 bis 06.11.2026 23:59 Uhr
+ \nLV-Nr. 740811\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 5 SSt.)\n
+ Exam 1.\nAnmeldung: 20.10.2026 00:00 – 06.11.2026 23:59\nPrüfer/in: Sch
+ warzer C.\, Striessnig J.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_l
+ v.details?sem_id_in=26W&lvnr_id_in=740811
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740811
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: Pharmacology endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: Pharmacology endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:007137274ed2ee948207@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261202T083000
+DTEND;TZID=Europe/Vienna:20261202T103000
+SUMMARY:Prüfung: VO Ausgewählte Themen zu naturwissenschaftlichen Grundla
+ gen: Pharmacology
+DESCRIPTION:LV-Nr. 740811\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 
+ 5 SSt.)\nExam 2.\nAnmeldung: 11.11.2026 00:00 – 27.11.2026 23:59\nPrüfe
+ r/in: Schwarzer C.\, Striessnig J.\nhttps://lfuonline.uibk.ac.at/public/lf
+ uonline_lv.details?sem_id_in=26W&lvnr_id_in=740811
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740811
+CATEGORIES:Prüfung
+LOCATION:L.03.112
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Ausgewählte Themen zu naturwissenschaftlic
+ hen Grundlagen: Pharmacology
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0083121882e8ff2fb8bc@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261127T234400
+DTEND;TZID=Europe/Vienna:20261127T235900
+SUMMARY:Anmeldeschluss: VO Ausgewählte Themen zu naturwissenschaftlichen G
+ rundlagen: Pharmacology (Prüfung am 02.12.2026)
+DESCRIPTION:Anmeldung möglich ab 11.11.2026 00:00 bis 27.11.2026 23:59 Uhr
+ \nLV-Nr. 740811\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 5 SSt.)\n
+ Exam 2.\nAnmeldung: 11.11.2026 00:00 – 27.11.2026 23:59\nPrüfer/in: Sch
+ warzer C.\, Striessnig J.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_l
+ v.details?sem_id_in=26W&lvnr_id_in=740811
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740811
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: Pharmacology endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: Pharmacology endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e0cea038751e758b6935@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261110T083000
+DTEND;TZID=Europe/Vienna:20261110T103000
+SUMMARY:Prüfung: VO Ausgewählte Themen zu naturwissenschaftlichen Grundla
+ gen: Elective pharmaceutical manufacturing and biotechnology
+DESCRIPTION:LV-Nr. 740812\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 
+ 5 SSt.)\nPrüfungstermin\nAnmeldung: 20.10.2026 00:00 – 06.11.2026 23:59
+ \nPrüfer/in: Braun D.\, Fürtinger S.\nhttps://lfuonline.uibk.ac.at/publi
+ c/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740812
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740812
+CATEGORIES:Prüfung
+LOCATION:L.03.121
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Ausgewählte Themen zu naturwissenschaftlic
+ hen Grundlagen: Elective pharmaceutical manufacturing and biotechnology
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:17b8ac3438e031125ad1@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261106T234400
+DTEND;TZID=Europe/Vienna:20261106T235900
+SUMMARY:Anmeldeschluss: VO Ausgewählte Themen zu naturwissenschaftlichen G
+ rundlagen: Elective pharmaceutical manufacturing and biotechnology (Prüfu
+ ng am 10.11.2026)
+DESCRIPTION:Anmeldung möglich ab 20.10.2026 00:00 bis 06.11.2026 23:59 Uhr
+ \nLV-Nr. 740812\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 5 SSt.)\n
+ Prüfungstermin\nAnmeldung: 20.10.2026 00:00 – 06.11.2026 23:59\nPrüfer
+ /in: Braun D.\, Fürtinger S.\nhttps://lfuonline.uibk.ac.at/public/lfuonli
+ ne_lv.details?sem_id_in=26W&lvnr_id_in=740812
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740812
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: Elective pharmaceutical manufacturing and biotechnology ende
+ t in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: Elective pharmaceutical manufacturing and biotechnology ende
+ t in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82cffe515f8ceb39c5fb@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261202T083000
+DTEND;TZID=Europe/Vienna:20261202T103000
+SUMMARY:Prüfung: VO Ausgewählte Themen zu naturwissenschaftlichen Grundla
+ gen: Elective pharmaceutical manufacturing and biotechnology
+DESCRIPTION:LV-Nr. 740812\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 
+ 5 SSt.)\nPrüfung\nAnmeldung: 11.11.2026 00:00 – 27.11.2026 23:59\nPrüf
+ er/in: Braun D.\, Fürtinger S.\nhttps://lfuonline.uibk.ac.at/public/lfuon
+ line_lv.details?sem_id_in=26W&lvnr_id_in=740812
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740812
+CATEGORIES:Prüfung
+LOCATION:L.03.112
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Ausgewählte Themen zu naturwissenschaftlic
+ hen Grundlagen: Elective pharmaceutical manufacturing and biotechnology
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b18138bf468c7ca61cc@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261127T234400
+DTEND;TZID=Europe/Vienna:20261127T235900
+SUMMARY:Anmeldeschluss: VO Ausgewählte Themen zu naturwissenschaftlichen G
+ rundlagen: Elective pharmaceutical manufacturing and biotechnology (Prüfu
+ ng am 02.12.2026)
+DESCRIPTION:Anmeldung möglich ab 11.11.2026 00:00 bis 27.11.2026 23:59 Uhr
+ \nLV-Nr. 740812\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 5 SSt.)\n
+ Prüfung\nAnmeldung: 11.11.2026 00:00 – 27.11.2026 23:59\nPrüfer/in: Br
+ aun D.\, Fürtinger S.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.d
+ etails?sem_id_in=26W&lvnr_id_in=740812
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740812
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: Elective pharmaceutical manufacturing and biotechnology ende
+ t in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: Elective pharmaceutical manufacturing and biotechnology ende
+ t in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:16b1f3535bf1587e207c@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261110T083000
+DTEND;TZID=Europe/Vienna:20261110T103000
+SUMMARY:Prüfung: VO Ausgewählte Themen zu naturwissenschaftlichen Grundla
+ gen: chemistry and analytics
+DESCRIPTION:LV-Nr. 740813\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 
+ 5 SSt.)\nPrüfungstermin\nAnmeldung: 20.10.2026 00:00 – 06.11.2026 23:59
+ \nPrüfer/in: Cziferszky M.\, Ganzera M.\nhttps://lfuonline.uibk.ac.at/pub
+ lic/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740813
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740813
+CATEGORIES:Prüfung
+LOCATION:L.03.121
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Ausgewählte Themen zu naturwissenschaftlic
+ hen Grundlagen: chemistry and analytics
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:610f39526c0713dd585b@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261106T234400
+DTEND;TZID=Europe/Vienna:20261106T235900
+SUMMARY:Anmeldeschluss: VO Ausgewählte Themen zu naturwissenschaftlichen G
+ rundlagen: chemistry and analytics (Prüfung am 10.11.2026)
+DESCRIPTION:Anmeldung möglich ab 20.10.2026 00:00 bis 06.11.2026 23:59 Uhr
+ \nLV-Nr. 740813\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 5 SSt.)\n
+ Prüfungstermin\nAnmeldung: 20.10.2026 00:00 – 06.11.2026 23:59\nPrüfer
+ /in: Cziferszky M.\, Ganzera M.\nhttps://lfuonline.uibk.ac.at/public/lfuon
+ line_lv.details?sem_id_in=26W&lvnr_id_in=740813
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740813
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: chemistry and analytics endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: chemistry and analytics endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b1a2222090837a2c1523@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261202T083000
+DTEND;TZID=Europe/Vienna:20261202T103000
+SUMMARY:Prüfung: VO Ausgewählte Themen zu naturwissenschaftlichen Grundla
+ gen: chemistry and analytics
+DESCRIPTION:LV-Nr. 740813\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 
+ 5 SSt.)\nPrüfung\nAnmeldung: 11.11.2026 00:00 – 27.11.2026 23:59\nPrüf
+ er/in: Cziferszky M.\, Ganzera M.\nhttps://lfuonline.uibk.ac.at/public/lfu
+ online_lv.details?sem_id_in=26W&lvnr_id_in=740813
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740813
+CATEGORIES:Prüfung
+LOCATION:L.03.112
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Ausgewählte Themen zu naturwissenschaftlic
+ hen Grundlagen: chemistry and analytics
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6261ceb284516832a56e@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261127T234400
+DTEND;TZID=Europe/Vienna:20261127T235900
+SUMMARY:Anmeldeschluss: VO Ausgewählte Themen zu naturwissenschaftlichen G
+ rundlagen: chemistry and analytics (Prüfung am 02.12.2026)
+DESCRIPTION:Anmeldung möglich ab 11.11.2026 00:00 bis 27.11.2026 23:59 Uhr
+ \nLV-Nr. 740813\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 5 SSt.)\n
+ Prüfung\nAnmeldung: 11.11.2026 00:00 – 27.11.2026 23:59\nPrüfer/in: Cz
+ iferszky M.\, Ganzera M.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv
+ .details?sem_id_in=26W&lvnr_id_in=740813
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740813
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: chemistry and analytics endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: chemistry and analytics endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:89168e706f0dc4a51cf5@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261110T083000
+DTEND;TZID=Europe/Vienna:20261110T103000
+SUMMARY:Prüfung: VO Ausgewählte Themen zu naturwissenschaftlichen Grundla
+ gen: genetics
+DESCRIPTION:LV-Nr. 740814\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 
+ 5 SSt.)\nPrüfungstermin\nAnmeldung: 20.10.2026 00:00 – 06.11.2026 23:59
+ \nPrüfer/in: Bodner M.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.
+ details?sem_id_in=26W&lvnr_id_in=740814
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740814
+CATEGORIES:Prüfung
+LOCATION:L.03.121
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Ausgewählte Themen zu naturwissenschaftlic
+ hen Grundlagen: genetics
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5534e2d85ca9006e762d@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261106T234400
+DTEND;TZID=Europe/Vienna:20261106T235900
+SUMMARY:Anmeldeschluss: VO Ausgewählte Themen zu naturwissenschaftlichen G
+ rundlagen: genetics (Prüfung am 10.11.2026)
+DESCRIPTION:Anmeldung möglich ab 20.10.2026 00:00 bis 06.11.2026 23:59 Uhr
+ \nLV-Nr. 740814\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 5 SSt.)\n
+ Prüfungstermin\nAnmeldung: 20.10.2026 00:00 – 06.11.2026 23:59\nPrüfer
+ /in: Bodner M.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?s
+ em_id_in=26W&lvnr_id_in=740814
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740814
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: genetics endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: genetics endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f200ef2759b3c610d471@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261202T083000
+DTEND;TZID=Europe/Vienna:20261202T103000
+SUMMARY:Prüfung: VO Ausgewählte Themen zu naturwissenschaftlichen Grundla
+ gen: genetics
+DESCRIPTION:LV-Nr. 740814\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 
+ 5 SSt.)\nPrüfung\nAnmeldung: 11.11.2026 00:00 – 27.11.2026 23:59\nPrüf
+ er/in: Bodner M.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details
+ ?sem_id_in=26W&lvnr_id_in=740814
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740814
+CATEGORIES:Prüfung
+LOCATION:L.03.112
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Ausgewählte Themen zu naturwissenschaftlic
+ hen Grundlagen: genetics
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b4c4f1605487385bc6f4@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261127T234400
+DTEND;TZID=Europe/Vienna:20261127T235900
+SUMMARY:Anmeldeschluss: VO Ausgewählte Themen zu naturwissenschaftlichen G
+ rundlagen: genetics (Prüfung am 02.12.2026)
+DESCRIPTION:Anmeldung möglich ab 11.11.2026 00:00 bis 27.11.2026 23:59 Uhr
+ \nLV-Nr. 740814\nModul: Pflichtmodul 1: Einführung (7\,5 ECTS\, 5 SSt.)\n
+ Prüfung\nAnmeldung: 11.11.2026 00:00 – 27.11.2026 23:59\nPrüfer/in: Bo
+ dner M.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_i
+ n=26W&lvnr_id_in=740814
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740814
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: genetics endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Ausgewählte Themen zu naturwissenschaftliche
+ n Grundlagen: genetics endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d43989dc1d506090171@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261126T150000
+DTEND;TZID=Europe/Vienna:20261126T163000
+SUMMARY:Prüfung: VO Zelluläre Signalwege und Physiologie von Wirkstofftar
+ gets
+DESCRIPTION:LV-Nr. 740816\nModul: Pflichtmodul 2: Präklinische Forschung u
+ nd Entwicklung (15 ECTS-AP\, 9 SSt.)\nExam 1.\nAnmeldung: 05.11.2026 00:00
+  – 23.11.2026 23:59\nPrüfer/in: Farhan H.\, Hengst L.\, Torres Quesada 
+ O.\, Valovka T.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?
+ sem_id_in=26W&lvnr_id_in=740816
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740816
+CATEGORIES:Prüfung
+LOCATION:L.03.112
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Zelluläre Signalwege und Physiologie von W
+ irkstofftargets
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8e74103cf315d7af8127@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261123T234400
+DTEND;TZID=Europe/Vienna:20261123T235900
+SUMMARY:Anmeldeschluss: VO Zelluläre Signalwege und Physiologie von Wirkst
+ offtargets (Prüfung am 26.11.2026)
+DESCRIPTION:Anmeldung möglich ab 05.11.2026 00:00 bis 23.11.2026 23:59 Uhr
+ \nLV-Nr. 740816\nModul: Pflichtmodul 2: Präklinische Forschung und Entwic
+ klung (15 ECTS-AP\, 9 SSt.)\nExam 1.\nAnmeldung: 05.11.2026 00:00 – 23.1
+ 1.2026 23:59\nPrüfer/in: Farhan H.\, Hengst L.\, Torres Quesada O.\, Valo
+ vka T.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in
+ =26W&lvnr_id_in=740816
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740816
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Zelluläre Signalwege und Physiologie von Wir
+ kstofftargets endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Zelluläre Signalwege und Physiologie von Wir
+ kstofftargets endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:55d15d343afce405d2f5@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261218T103000
+DTEND;TZID=Europe/Vienna:20261218T120000
+SUMMARY:Prüfung: VO Zelluläre Signalwege und Physiologie von Wirkstofftar
+ gets
+DESCRIPTION:LV-Nr. 740816\nModul: Pflichtmodul 2: Präklinische Forschung u
+ nd Entwicklung (15 ECTS-AP\, 9 SSt.)\nExam 2.\nAnmeldung: 27.11.2026 00:00
+  – 15.12.2026 23:59\nPrüfer/in: Farhan H.\, Hengst L.\, Torres Quesada 
+ O.\, Valovka T.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?
+ sem_id_in=26W&lvnr_id_in=740816
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740816
+CATEGORIES:Prüfung
+LOCATION:L.03.112
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Zelluläre Signalwege und Physiologie von W
+ irkstofftargets
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2652001e9f39d1228672@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261215T234400
+DTEND;TZID=Europe/Vienna:20261215T235900
+SUMMARY:Anmeldeschluss: VO Zelluläre Signalwege und Physiologie von Wirkst
+ offtargets (Prüfung am 18.12.2026)
+DESCRIPTION:Anmeldung möglich ab 27.11.2026 00:00 bis 15.12.2026 23:59 Uhr
+ \nLV-Nr. 740816\nModul: Pflichtmodul 2: Präklinische Forschung und Entwic
+ klung (15 ECTS-AP\, 9 SSt.)\nExam 2.\nAnmeldung: 27.11.2026 00:00 – 15.1
+ 2.2026 23:59\nPrüfer/in: Farhan H.\, Hengst L.\, Torres Quesada O.\, Valo
+ vka T.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in
+ =26W&lvnr_id_in=740816
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740816
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Zelluläre Signalwege und Physiologie von Wir
+ kstofftargets endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Zelluläre Signalwege und Physiologie von Wir
+ kstofftargets endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:402818e2a0b2e6e807d1@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261116T110000
+DTEND;TZID=Europe/Vienna:20261116T123000
+SUMMARY:Prüfung: VO Mechanismen der Arzneimittelwirkung
+DESCRIPTION:LV-Nr. 740817\nModul: Pflichtmodul 2: Präklinische Forschung u
+ nd Entwicklung (15 ECTS-AP\, 9 SSt.)\nExam 1.\nAnmeldung: 26.10.2026 00:00
+  – 11.11.2026 23:59\nPrüfer/in: Schwarzer C.\, Striessnig J.\nhttps://l
+ fuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=7
+ 40817
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740817
+CATEGORIES:Prüfung
+LOCATION:L.03.112
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Mechanismen der Arzneimittelwirkung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:031d89528753411f1552@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261111T234400
+DTEND;TZID=Europe/Vienna:20261111T235900
+SUMMARY:Anmeldeschluss: VO Mechanismen der Arzneimittelwirkung (Prüfung am
+  16.11.2026)
+DESCRIPTION:Anmeldung möglich ab 26.10.2026 00:00 bis 11.11.2026 23:59 Uhr
+ \nLV-Nr. 740817\nModul: Pflichtmodul 2: Präklinische Forschung und Entwic
+ klung (15 ECTS-AP\, 9 SSt.)\nExam 1.\nAnmeldung: 26.10.2026 00:00 – 11.1
+ 1.2026 23:59\nPrüfer/in: Schwarzer C.\, Striessnig J.\nhttps://lfuonline.
+ uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740817
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740817
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Mechanismen der Arzneimittelwirkung endet in 
+ 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Mechanismen der Arzneimittelwirkung endet in 
+ 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2e66b32afd7c8a2cd540@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261214T133000
+DTEND;TZID=Europe/Vienna:20261214T150000
+SUMMARY:Prüfung: VO Mechanismen der Arzneimittelwirkung
+DESCRIPTION:LV-Nr. 740817\nModul: Pflichtmodul 2: Präklinische Forschung u
+ nd Entwicklung (15 ECTS-AP\, 9 SSt.)\nExam 2.\nAnmeldung: 23.11.2026 00:00
+  – 10.12.2026 23:59\nPrüfer/in: Schwarzer C.\, Striessnig J.\nhttps://l
+ fuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=7
+ 40817
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740817
+CATEGORIES:Prüfung
+LOCATION:L.03.112
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Mechanismen der Arzneimittelwirkung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:298e326ea0cf5a185eba@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261210T234400
+DTEND;TZID=Europe/Vienna:20261210T235900
+SUMMARY:Anmeldeschluss: VO Mechanismen der Arzneimittelwirkung (Prüfung am
+  14.12.2026)
+DESCRIPTION:Anmeldung möglich ab 23.11.2026 00:00 bis 10.12.2026 23:59 Uhr
+ \nLV-Nr. 740817\nModul: Pflichtmodul 2: Präklinische Forschung und Entwic
+ klung (15 ECTS-AP\, 9 SSt.)\nExam 2.\nAnmeldung: 23.11.2026 00:00 – 10.1
+ 2.2026 23:59\nPrüfer/in: Schwarzer C.\, Striessnig J.\nhttps://lfuonline.
+ uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740817
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740817
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Mechanismen der Arzneimittelwirkung endet in 
+ 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Mechanismen der Arzneimittelwirkung endet in 
+ 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea45a96938ce3722cf0a@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20270107T133000
+DTEND;TZID=Europe/Vienna:20270107T150000
+SUMMARY:Prüfung: VO Präklinische Pharmakologie
+DESCRIPTION:LV-Nr. 740818\nModul: Pflichtmodul 2: Präklinische Forschung u
+ nd Entwicklung (15 ECTS-AP\, 9 SSt.)\nExam 1.\nAnmeldung: 14.12.2026 00:00
+  – 04.01.2027 23:59\nPrüfer/in: Blust V.\, Kähler S.\, Paparella M.\, 
+ Santos Sierra S.\, Schröter A.\, Schwarzer C.\, Sporer E.\, Striessnig J.
+ \, Winkler S.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?se
+ m_id_in=26W&lvnr_id_in=740818
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740818
+CATEGORIES:Prüfung
+LOCATION:L.03.112 CCB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Präklinische Pharmakologie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82aa7857ed53ebdf6c11@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20270104T234400
+DTEND;TZID=Europe/Vienna:20270104T235900
+SUMMARY:Anmeldeschluss: VO Präklinische Pharmakologie (Prüfung am 07.01.2
+ 027)
+DESCRIPTION:Anmeldung möglich ab 14.12.2026 00:00 bis 04.01.2027 23:59 Uhr
+ \nLV-Nr. 740818\nModul: Pflichtmodul 2: Präklinische Forschung und Entwic
+ klung (15 ECTS-AP\, 9 SSt.)\nExam 1.\nAnmeldung: 14.12.2026 00:00 – 04.0
+ 1.2027 23:59\nPrüfer/in: Blust V.\, Kähler S.\, Paparella M.\, Santos Si
+ erra S.\, Schröter A.\, Schwarzer C.\, Sporer E.\, Striessnig J.\, Winkle
+ r S.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=2
+ 6W&lvnr_id_in=740818
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740818
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Präklinische Pharmakologie endet in 3 Tag(en
+ )
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Präklinische Pharmakologie endet in 1 Tag(en
+ )
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31357b4d7f3096e87558@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20270125T103000
+DTEND;TZID=Europe/Vienna:20270125T120000
+SUMMARY:Prüfung: VO Wirkstoffdesign\, Produktion und Qualitätskontrolle v
+ on Arzneimitteln
+DESCRIPTION:LV-Nr. 740820\nModul: Pflichtmodul 3: Qualitätsaspekte von Pr
+ üfpräparaten (7\,5 ECTS-AP\, 5 SSt.)\nExam 1.\nAnmeldung: 04.01.2027 00:
+ 00 – 21.01.2027 23:59\nPrüfer/in: Braun D.\, Fürtinger S.\, Ganzera M.
+ \, Spetea M.\, Sporer E.\, Wollmann G.\nhttps://lfuonline.uibk.ac.at/publi
+ c/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740820
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740820
+CATEGORIES:Prüfung
+LOCATION:L.03.112 CCB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung VO Wirkstoffdesign\, Produktion und Qualitäts
+ kontrolle von Arzneimitteln
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2bc2b9213ebdad82e64a@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20270121T234400
+DTEND;TZID=Europe/Vienna:20270121T235900
+SUMMARY:Anmeldeschluss: VO Wirkstoffdesign\, Produktion und Qualitätskontr
+ olle von Arzneimitteln (Prüfung am 25.01.2027)
+DESCRIPTION:Anmeldung möglich ab 04.01.2027 00:00 bis 21.01.2027 23:59 Uhr
+ \nLV-Nr. 740820\nModul: Pflichtmodul 3: Qualitätsaspekte von Prüfpräpar
+ aten (7\,5 ECTS-AP\, 5 SSt.)\nExam 1.\nAnmeldung: 04.01.2027 00:00 – 21.
+ 01.2027 23:59\nPrüfer/in: Braun D.\, Fürtinger S.\, Ganzera M.\, Spetea 
+ M.\, Sporer E.\, Wollmann G.\nhttps://lfuonline.uibk.ac.at/public/lfuonlin
+ e_lv.details?sem_id_in=26W&lvnr_id_in=740820
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740820
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Wirkstoffdesign\, Produktion und Qualitätsko
+ ntrolle von Arzneimitteln endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Wirkstoffdesign\, Produktion und Qualitätsko
+ ntrolle von Arzneimitteln endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01a986f23a835ed5e475@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261214T234400
+DTEND;TZID=Europe/Vienna:20261214T235900
+SUMMARY:Anmeldeschluss: SE Einführung in das wissenschaftliche Arbeiten
+DESCRIPTION:Anmeldung möglich ab 01.09.2026 00:00 bis 14.12.2026 23:59 Uhr
+ \nLV-Nr. 740876\nModul: Pflichtmodul 9: Vorbereitung Masterarbeit (2\,5 EC
+ TS-AP\, 0\,5 SSt.)\nAnmeldung: 01.09.2026 00:00 – 14.12.2026 23:59\nPrü
+ fer/in: Decristoforo C.\, Striessnig J.\nhttps://lfuonline.uibk.ac.at/publ
+ ic/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740876
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740876
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für SE Einführung in das wissenschaftliche Arbeiten
+  endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für SE Einführung in das wissenschaftliche Arbeiten
+  endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eaa86a52bc295b8f7541@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261214T234400
+DTEND;TZID=Europe/Vienna:20261214T235900
+SUMMARY:Anmeldeschluss: SE Praxis in der Industrie oder ähnlichen Institut
+ ionen
+DESCRIPTION:Anmeldung möglich ab 01.09.2026 00:00 bis 14.12.2026 23:59 Uhr
+ \nLV-Nr. 740875\nModul: Wahlmodul 1: Praxis in der Industrie (15 ECTS-AP)\
+ nAnmeldung: 01.09.2026 00:00 – 14.12.2026 23:59\nPrüfer/in: Decristofor
+ o C.\, Passecker J.\, Striessnig J.\nhttps://lfuonline.uibk.ac.at/public/l
+ fuonline_lv.details?sem_id_in=26W&lvnr_id_in=740875
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740875
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für SE Praxis in der Industrie oder ähnlichen Insti
+ tutionen endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für SE Praxis in der Industrie oder ähnlichen Insti
+ tutionen endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3b764e905018d3b9232c@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261030T090000
+DTEND;TZID=Europe/Vienna:20261030T103000
+SUMMARY:Prüfung: SE Praxis in der Industrie oder ähnlichen Institutionen
+DESCRIPTION:LV-Nr. 740875\nModul: Wahlmodul 1: Praxis in der Industrie (15 
+ ECTS-AP)\nPresentation\nAnmeldung: 09.10.2026 00:00 – 27.10.2026 23:59\n
+ Prüfer/in: Decristoforo C.\, Passecker J.\, Striessnig J.\nhttps://lfuonl
+ ine.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740875
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740875
+CATEGORIES:Prüfung
+LOCATION:SR 60408
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Prüfung SE Praxis in der Industrie oder ähnlichen Ins
+ titutionen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c175e63f549df7d62427@pharmazie-pruefungstermine
+DTSTAMP:20261210T093425Z
+DTSTART;TZID=Europe/Vienna:20261027T234400
+DTEND;TZID=Europe/Vienna:20261027T235900
+SUMMARY:Anmeldeschluss: SE Praxis in der Industrie oder ähnlichen Institut
+ ionen (Prüfung am 30.10.2026)
+DESCRIPTION:Anmeldung möglich ab 09.10.2026 00:00 bis 27.10.2026 23:59 Uhr
+ \nLV-Nr. 740875\nModul: Wahlmodul 1: Praxis in der Industrie (15 ECTS-AP)\
+ nPresentation\nAnmeldung: 09.10.2026 00:00 – 27.10.2026 23:59\nPrüfer/i
+ n: Decristoforo C.\, Passecker J.\, Striessnig J.\nhttps://lfuonline.uibk.
+ ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740875
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
+ lvnr_id_in=740875
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für SE Praxis in der Industrie oder ähnlichen Insti
+ tutionen endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für SE Praxis in der Industrie oder ähnlichen Insti
+ tutionen endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

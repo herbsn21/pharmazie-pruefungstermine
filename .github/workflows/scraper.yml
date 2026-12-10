@@ -1,0 +1,44 @@
+name: Prüfungstermine Scraper
+
+on:
+  schedule:
+    # Täglich um 06:00 UTC = 08:00 Uhr österreichischer Sommerzeit (CEST)
+    # Im Winter (CET) entspricht das 07:00 Uhr – ggf. auf 0 7 * * * ändern
+    - cron: '0 6 * * *'
+  workflow_dispatch:        # Ermöglicht manuellen Start per Knopfdruck auf GitHub
+
+permissions:
+  contents: write           # Nötig damit der Bot die Datendatei zurück committen kann
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python 3.11 einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Prüfungstermine scrapen und E-Mail senden
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_TO:  ${{ secrets.EMAIL_TO }}
+        run: python pruefungstermine_scraper.py --once
+
+      - name: Aktualisierte Daten ins Repository speichern
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/
+          git diff --staged --quiet || git commit -m "Prüfungstermine Update $(date '+%Y-%m-%d')"
+          git push

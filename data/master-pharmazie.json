@@ -1,0 +1,609 @@
+{
+  "timestamp": "2026-12-10T09:33:35.754120",
+  "semester_id": "26W",
+  "modules": {
+    "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 1: Biochemie und Molekularbiologie (2,5 ECTS-AP, 3 SSt. )": {
+      "740690": {
+        "name": "VU Biochemische und molekularbiologische Übungen, 4 Gruppen",
+        "typ": "VU",
+        "exams": []
+      }
+    },
+    "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 2: Pharmakognosie - Biogene Arzneimittel (12,5 ECTS-AP, 8 SSt.)": {
+      "740230": {
+        "name": "VO Biogene Arzneimittel",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740230-0",
+            "anmeldezeitraum": "01.09.2026 00:00 – 31.10.2026 23:59",
+            "pruefer": "Moser S."
+          },
+          {
+            "gruppe": "740230-0",
+            "anmeldezeitraum": "13.01.2027 00:00 – 12.02.2027 23:59",
+            "datum": "Mo 15.02.2027  10.00–11.00",
+            "zeit": "10.00 Uhr",
+            "ort": "M.EG.180",
+            "pruefer": "Moser S.",
+            "index": "1. Prüfungstermin"
+          },
+          {
+            "gruppe": "740230-0",
+            "anmeldezeitraum": "25.02.2027 00:00 – 26.03.2027 23:59",
+            "datum": "Mi 31.03.2027  10.00–11.00",
+            "zeit": "10.00 Uhr",
+            "ort": "M.EG.180",
+            "pruefer": "Moser S.",
+            "index": "2. Prüfungstermin"
+          }
+        ]
+      },
+      "740231": {
+        "name": "UE Qualitätskontrolle von Arzneipflanzen, Kurs A, 4 Gruppen",
+        "typ": "UE",
+        "exams": []
+      },
+      "740232": {
+        "name": "UE Qualitätskontrolle von Arzneipflanzen, Kurs B, 4 Gruppen",
+        "typ": "UE",
+        "exams": []
+      }
+    },
+    "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 3: Pharmakologie und Arzneitherapie I (10 ECTS-AP; 5 SSt.)": {
+      "740430": {
+        "name": "VO Arzneitherapie und klinische Pharmazie I",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740430-0",
+            "anmeldezeitraum": "03.01.2027 00:00 – 27.01.2027 23:59",
+            "datum": "03.02.2027",
+            "zeit": "09:00",
+            "ort": "M.EG.180/L.EG.200",
+            "hinweis": "1. Prüfungstermin",
+            "pruefer": "Belkacemi A., Sartori S., Singewald N."
+          },
+          {
+            "gruppe": "740430-0",
+            "anmeldezeitraum": "24.01.2027 00:00 – 17.02.2027 23:59",
+            "datum": "24.02.2027",
+            "zeit": "9:00",
+            "ort": "M.EG.180/L.EG.200",
+            "hinweis": "2. Prüfungstermin",
+            "pruefer": "Belkacemi A., Sartori S., Singewald N."
+          },
+          {
+            "gruppe": "740430-0",
+            "anmeldezeitraum": "22.02.2027 00:00 – 15.03.2027 23:59",
+            "datum": "Mo 22.03.2027  09.00–11.00",
+            "zeit": "9:00",
+            "ort": "M.EG.180/L.EG.200",
+            "hinweis": "3. Prüfungstermin",
+            "pruefer": "Belkacemi A., Sartori S., Singewald N.",
+            "index": "3. Prüfungstermin"
+          },
+          {
+            "gruppe": "740430-0",
+            "anmeldezeitraum": "28.05.2027 00:00 – 21.06.2027 23:59",
+            "datum": "28.06.2027",
+            "zeit": "9:00",
+            "ort": "M.EG.180/L.EG.200",
+            "hinweis": "4. Prüfungstermin",
+            "pruefer": "Belkacemi A., Sartori S., Singewald N."
+          },
+          {
+            "gruppe": "740430-0",
+            "anmeldezeitraum": "27.08.2027 00:00 – 20.09.2027 23:59",
+            "datum": "27.09.2027",
+            "zeit": "09:00",
+            "ort": "M.EG.180/L.EG.200",
+            "hinweis": "5. Prüfungstermin",
+            "pruefer": "Belkacemi A., Sartori S., Singewald N."
+          }
+        ]
+      }
+    },
+    "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 4: Medizinische Chemie (5 ECTS-AP, 2 SSt.)": {
+      "740130": {
+        "name": "VO Medizinische Chemie",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740130-0",
+            "anmeldezeitraum": "03.12.2026 14:00 – 24.01.2027 23:59",
+            "datum": "Mi 27.01.2027  10.00–11.30",
+            "zeit": "10.00 Uhr",
+            "ort": "M.EG.180",
+            "pruefer": "Liedl K.",
+            "index": "1. Prüfungstermin"
+          },
+          {
+            "gruppe": "740130-0",
+            "anmeldezeitraum": "07.01.2027 00:00 – 08.02.2027 23:59",
+            "datum": "Do 11.02.2027  12.30–14.00",
+            "zeit": "12.30 Uhr",
+            "ort": "Hörsaal 7",
+            "pruefer": "Liedl K.",
+            "index": "2. Prüfungstermin"
+          }
+        ]
+      }
+    },
+    "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 7: Pharmakologie und Arzneitherapie II (10 ECTS-AP; 5 SSt.)": {
+      "740530": {
+        "name": "VU Arzneitherapie und Medikationsmanagement (2 Gruppen)",
+        "typ": "VU",
+        "exams": []
+      }
+    },
+    "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 9: Chemische Diagnostik II (7,5 ECTS-AP; 6 SSt.)": {
+      "740131": {
+        "name": "UE Chemische Diagnostik, 4 Gruppen",
+        "typ": "UE",
+        "exams": []
+      },
+      "740132": {
+        "name": "UE Chemische Diagnostik, 3 Gruppen",
+        "typ": "UE",
+        "exams": []
+      }
+    },
+    "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 10: Pharmazeutische Praxis (2,5 ECTS-AP; 2 SSt.)": {
+      "740030": {
+        "name": "VO Gesetzeskunde für Pharmazeutinnen und Pharmazeuten",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740030-0",
+            "anmeldezeitraum": "24.09.2026 00:00 – 25.10.2026 23:59",
+            "datum": "Mi 28.10.2026  16.30–17.30",
+            "zeit": "16.30 Uhr",
+            "ort": "L.EG.220",
+            "pruefer": "Schüllner F.",
+            "index": "Prüfung"
+          },
+          {
+            "gruppe": "740030-0",
+            "anmeldezeitraum": "11.11.2026 00:00 – 12.12.2026 23:59",
+            "datum": "Di 15.12.2026  16.30–17.30",
+            "zeit": "16.30 Uhr",
+            "ort": "L.EG.220",
+            "pruefer": "Schüllner F.",
+            "index": "Prüfung"
+          },
+          {
+            "gruppe": "740030-0",
+            "anmeldezeitraum": "16.12.2026 00:00 – 22.01.2027 23:59",
+            "datum": "Di 26.01.2027  16.30–17.30",
+            "zeit": "16.30 Uhr",
+            "ort": "L.EG.220",
+            "pruefer": "Schüllner F.",
+            "index": "Prüfung"
+          }
+        ]
+      },
+      "740031": {
+        "name": "EX Pharmazeutische Forschung in der Industrie, 2 Gruppen",
+        "typ": "EX",
+        "exams": []
+      }
+    },
+    "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 11: Einführung in das wissenschaftliche Arbeiten (5 ECTS-AP; 5 SSt.)": {
+      "740032": {
+        "name": "VU Wissenschaftliches Schreiben und Statistik",
+        "typ": "VU",
+        "exams": []
+      },
+      "740133": {
+        "name": "UE Arbeitstechniken  (Pharmazeutische Chemie)",
+        "typ": "UE",
+        "exams": []
+      },
+      "740134": {
+        "name": "SE Neue Forschungsergebnisse (Pharmazeutische Chemie)",
+        "typ": "SE",
+        "exams": []
+      },
+      "740233": {
+        "name": "UE Arbeitstechniken (Pharmakognosie)",
+        "typ": "UE",
+        "exams": []
+      },
+      "740234": {
+        "name": "SE Neue Forschungsergebnisse (Pharmakognosie)",
+        "typ": "SE",
+        "exams": []
+      },
+      "740330": {
+        "name": "UE Arbeitstechniken (Pharmazeutische Technologie)",
+        "typ": "UE",
+        "exams": []
+      },
+      "740331": {
+        "name": "SE Neue Forschungsergebnisse (Pharmazeutische Technologie)",
+        "typ": "SE",
+        "exams": []
+      },
+      "740431": {
+        "name": "UE Arbeitstechniken (Pharmakologie & Toxikologie)",
+        "typ": "UE",
+        "exams": []
+      },
+      "740432": {
+        "name": "SE Neue Forschungsergebnisse (Pharmakologie & Toxikologie)",
+        "typ": "SE",
+        "exams": []
+      }
+    },
+    "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP; 4 SSt.)": {
+      "740531": {
+        "name": "VO Arzneimitteltherapiesicherheit",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740531-0",
+            "anmeldezeitraum": "09.12.2026 08:15 – 16.12.2026 23:59",
+            "datum": "Fr 18.12.2026  08.30–09.30",
+            "zeit": "08.30 Uhr",
+            "ort": "L.EG.200",
+            "pruefer": "Weidmann A.",
+            "index": "1. Prüfungstermin"
+          },
+          {
+            "gruppe": "740531-0",
+            "anmeldezeitraum": "22.12.2026 00:00 – 25.01.2027 23:59",
+            "datum": "Mi 27.01.2027  08.30–09.30",
+            "zeit": "08.30 Uhr",
+            "ort": "M.EG.180",
+            "pruefer": "Weidmann A.",
+            "index": "2. Prüfungstermin"
+          }
+        ]
+      },
+      "740532": {
+        "name": "SE Arzneimitteltherapiesicherheit (3 Gruppen)",
+        "typ": "SE",
+        "exams": [
+          {
+            "gruppe": "740532-0",
+            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
+            "pruefer": "Hochhold D., Weidmann A."
+          },
+          {
+            "gruppe": "740532-1",
+            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
+            "pruefer": "Hochhold D., Weidmann A."
+          },
+          {
+            "gruppe": "740532-2",
+            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
+            "pruefer": "Hochhold D., Weidmann A."
+          },
+          {
+            "gruppe": "740532-3",
+            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
+            "pruefer": "Hochhold D., Weidmann A."
+          }
+        ]
+      },
+      "740533": {
+        "name": "UE Arzneimitteltherapiesicherheit (3 Gruppen)",
+        "typ": "UE",
+        "exams": [
+          {
+            "gruppe": "740533-0",
+            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
+            "pruefer": "Hochhold D."
+          },
+          {
+            "gruppe": "740533-1",
+            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
+            "pruefer": "Hochhold D."
+          },
+          {
+            "gruppe": "740533-2",
+            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
+            "pruefer": "Hochhold D."
+          },
+          {
+            "gruppe": "740533-3",
+            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
+            "pruefer": "Hochhold D."
+          }
+        ]
+      }
+    },
+    "Wahlmodule (15 ECTS-AP) › Wahmodul 1: Therapieindividualisierung in speziellen Patientinnen- und Patientengruppen / personalisierte Arzneitherapie (5 ECTS-AP; 2,5 SSt.)": {
+      "740534": {
+        "name": "VO Therapieindividualisierung in speziellen Patientinnen- und Patientengruppen / personalisierte Arzneitherapie",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740534-0",
+            "anmeldezeitraum": "02.12.2026 00:00 – 03.01.2027 23:59",
+            "datum": "Do 07.01.2027  11.15–12.15",
+            "zeit": "11.15 Uhr",
+            "ort": "L.EG.220",
+            "pruefer": "Hochhold D., Kurzthaler I., Sonnleitner-Heglmeier A., Weber F., Willis M.",
+            "index": "1. Prüfungstermin"
+          },
+          {
+            "gruppe": "740534-0",
+            "anmeldezeitraum": "03.01.2027 00:00 – 04.02.2027 23:59",
+            "datum": "Mo 08.02.2027  09.15–10.15",
+            "zeit": "09.15 Uhr",
+            "ort": "M.EG.180",
+            "pruefer": "Hochhold D., Kurzthaler I., Sonnleitner-Heglmeier A., Weber F., Willis M.",
+            "index": "2. Prüfungstermin"
+          },
+          {
+            "gruppe": "740534-0",
+            "anmeldezeitraum": "25.02.2027 00:00 – 26.03.2027 23:59",
+            "datum": "Di 30.03.2027  10.15–11.15",
+            "zeit": "10.15 Uhr",
+            "ort": "L.01.220",
+            "pruefer": "Hochhold D., Kurzthaler I., Sonnleitner-Heglmeier A., Weber F., Willis M.",
+            "index": "3. Prüfungstermin"
+          }
+        ]
+      },
+      "740535": {
+        "name": "SE Therapieindividualisierung in speziellen Patientinnen- und Patientengruppen / personalisierte Arzneitherapie (3 Gruppen)",
+        "typ": "SE",
+        "exams": []
+      }
+    },
+    "Wahlmodule (15 ECTS-AP) › Wahlmodul 2: Naturstoffanalytik (5 ECTS-AP; 4 SSt.)": {
+      "740235": {
+        "name": "SE Strukturaufklärung von Naturstoffen mittels NMR und MS",
+        "typ": "SE",
+        "exams": []
+      },
+      "740236": {
+        "name": "SE Moderne analytische Verfahren - Kopplungstechniken",
+        "typ": "SE",
+        "exams": []
+      },
+      "740237": {
+        "name": "VU Analyse von Giften, Drogen und Dopingsubstanzen",
+        "typ": "VU",
+        "exams": [
+          {
+            "datum": "Di 26.01.2027  10.00–12.00",
+            "ort": "Besprechungsraum 03K060 Besprechungsraum 03K060",
+            "index": "Prüfung"
+          }
+        ]
+      }
+    },
+    "Wahlmodule (15 ECTS-AP) › Wahlmodul 3: Kosmetik in der Pharmazie (5 ECTS-AP; 4 SSt.)": {
+      "740332": {
+        "name": "VO Kosmetik",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740332-0",
+            "anmeldezeitraum": "01.09.2026 00:00 – 05.02.2027 23:59",
+            "datum": "",
+            "pruefer": "Bernkop-Schnürch A."
+          }
+        ]
+      },
+      "740333": {
+        "name": "SE Kosmetik",
+        "typ": "SE",
+        "exams": []
+      },
+      "740334": {
+        "name": "UE Kosmetik",
+        "typ": "UE",
+        "exams": []
+      }
+    },
+    "Wahlmodule (15 ECTS-AP) › Wahlmodul 4: Drug Design (5 ECTS-AP; 3 SSt.)": {
+      "740135": {
+        "name": "VO Moderne synthetische Methoden",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740135-0",
+            "anmeldezeitraum": "28.10.2026 13:00 – 11.12.2026 23:59",
+            "datum": "Di 15.12.2026  12.30–13.30",
+            "zeit": "12:30-13:30",
+            "ort": "M.EG.180",
+            "pruefer": "Cziferszky M., Waldhart C.",
+            "index": "1. Prüfungstermin"
+          }
+        ]
+      },
+      "740136": {
+        "name": "VU Drug Design",
+        "typ": "VU",
+        "exams": []
+      }
+    },
+    "Wahlmodule (15 ECTS-AP) › Wahlmodul 5: Neue Therapien (5 ECTS-AP; 2,5 SSt.)": {
+      "740433": {
+        "name": "VO Advanced Therapy Medicinal Products (ATMPs), einschließlich Gen- und Stammzelltherapie",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740433-0",
+            "anmeldezeitraum": "03.01.2027 00:00 – 01.02.2027 23:59",
+            "datum": "Mi 03.02.2027  15.00–17.00",
+            "zeit": "15:00",
+            "ort": "L.EG.200",
+            "hinweis": "1. Prüfungstermin",
+            "pruefer": "Tuluc P.",
+            "index": "1. Prüfungstermin"
+          },
+          {
+            "gruppe": "740433-0",
+            "anmeldezeitraum": "24.01.2027 00:00 – 22.02.2027 23:59",
+            "datum": "Mi 24.02.2027  15.00–17.00",
+            "zeit": "15:00",
+            "ort": "L.EG.200",
+            "hinweis": "2. Prüfungstermin",
+            "pruefer": "Tuluc P.",
+            "index": "2. Prüfungstermin"
+          },
+          {
+            "gruppe": "740433-0",
+            "anmeldezeitraum": "28.05.2027 00:00 – 25.06.2027 08:00",
+            "datum": "Mo 28.06.2027  15.00–17.00",
+            "zeit": "15:00",
+            "ort": "L.EG.200",
+            "hinweis": "3. Prüfungstermin",
+            "pruefer": "Tuluc P.",
+            "index": "3. Prüfungstermin"
+          },
+          {
+            "gruppe": "740433-0",
+            "anmeldezeitraum": "27.08.2027 00:00 – 24.09.2027 08:00",
+            "datum": "27.09.2027",
+            "zeit": "15:00",
+            "ort": "L.EG.200",
+            "hinweis": "4. Prüfungstermin",
+            "pruefer": "Tuluc P."
+          }
+        ]
+      },
+      "740434": {
+        "name": "SE Ausgewählte Aspekte neuer Arzneitherapien, einschließlich geschlechtsspezifischer Aspekte",
+        "typ": "SE",
+        "exams": []
+      }
+    },
+    "Wahlmodule (15 ECTS-AP) › Wahlmodul 7: Vertiefende Aspekte der pharmazeutischen Technologie (5 ECTS-AP; 4 SSt.)": {
+      "740335": {
+        "name": "VO Industrielle Forschung und Produktentwicklung",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740335-0",
+            "anmeldezeitraum": "01.09.2026 00:00 – 09.11.2026 23:59",
+            "pruefer": "Braun D."
+          },
+          {
+            "gruppe": "740335-0",
+            "anmeldezeitraum": "07.01.2027 00:00 – 25.01.2027 23:59",
+            "datum": "Do 28.01.2027  16.00–18.00",
+            "zeit": "16:00",
+            "ort": "SR 30136, JMH",
+            "pruefer": "Braun D."
+          }
+        ]
+      }
+    },
+    "Wahlmodule (15 ECTS-AP) › Wahlmodul 9: Praktische Aspekte der Naturstoffforschung (5 ECTS-AP, 4 SSt.)": {
+      "740238": {
+        "name": "VU Qualitätskontrolle von TCM Pflanzen",
+        "typ": "VU",
+        "exams": []
+      },
+      "740239": {
+        "name": "VU Phytopharmaka - Suche nach bioaktiven Naturstoffen",
+        "typ": "VU",
+        "exams": []
+      },
+      "740240": {
+        "name": "VU Phytopharmaka - Qualitätskontrolle",
+        "typ": "VU",
+        "exams": []
+      }
+    },
+    "Wahlmodule (15 ECTS-AP) › Wahlmodul 10: Polymere Hilfsstoffe (5 ECTS-AP, 4 SSt.)": {
+      "740336": {
+        "name": "VO Polymere in der Biomedizin",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740336-0",
+            "anmeldezeitraum": "01.09.2026 00:00 – 05.02.2027 23:59",
+            "pruefer": "Kali G."
+          },
+          {
+            "gruppe": "740336-0",
+            "anmeldezeitraum": "14.12.2026 00:00 – 08.01.2027 23:59",
+            "datum": "12.01.2027",
+            "zeit": "09:00",
+            "ort": "L.04.183",
+            "pruefer": "Kali G."
+          },
+          {
+            "gruppe": "740336-0",
+            "anmeldezeitraum": "21.12.2026 00:00 – 11.01.2027 23:59",
+            "datum": "26.01.2027",
+            "zeit": "09:00",
+            "ort": "L.04.183",
+            "pruefer": "Kali G."
+          },
+          {
+            "gruppe": "740336-0",
+            "anmeldezeitraum": "28.12.2026 00:00 – 27.01.2027 23:59",
+            "datum": "29.01.2027",
+            "zeit": "09:00",
+            "ort": "L.EG.070",
+            "pruefer": "Kali G."
+          }
+        ]
+      },
+      "740337": {
+        "name": "SE Polymere in der Biomedizin",
+        "typ": "SE",
+        "exams": []
+      },
+      "740338": {
+        "name": "UE Polymere in der Biomedizin",
+        "typ": "UE",
+        "exams": []
+      }
+    },
+    "Wahlmodule (15 ECTS-AP) › Wahlmodul 12: Krankenhaus- und Radiopharmazie (5 ECTS-AP, 3,5 SSt.)": {
+      "740536": {
+        "name": "VO Arzneitherapeutische Aspekte in der Krankenhauspharmazie",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740536-0",
+            "anmeldezeitraum": "09.12.2026 15:40 – 03.01.2027 23:59",
+            "datum": "Do 07.01.2027  11.15–12.15",
+            "zeit": "11.15 Uhr",
+            "ort": "L.EG.220",
+            "pruefer": "Fritsche G., Gitterle J., Hochhold D., Hotter F., Hubmann I., Jeske M., Langebner T., Mair S., Munz M., Sonnleitner-Heglmeier A., Steindl-Schönhuber T.",
+            "index": "1. Prüfungstermin"
+          },
+          {
+            "gruppe": "740536-0",
+            "anmeldezeitraum": "03.01.2027 00:00 – 04.02.2027 23:59",
+            "datum": "Mo 08.02.2027  09.15–10.15",
+            "zeit": "09.15 Uhr",
+            "ort": "M.EG.180",
+            "pruefer": "Fritsche G., Gitterle J., Hochhold D., Hotter F., Hubmann I., Jeske M., Langebner T., Mair S., Munz M., Sonnleitner-Heglmeier A., Steindl-Schönhuber T.",
+            "index": "2. Prüfungstermin"
+          },
+          {
+            "gruppe": "740536-0",
+            "anmeldezeitraum": "25.02.2027 00:00 – 26.03.2027 23:59",
+            "datum": "Di 30.03.2027  10.15–11.15",
+            "ort": "L.01.220",
+            "pruefer": "Fritsche G., Gitterle J., Hochhold D., Hotter F., Hubmann I., Jeske M., Langebner T., Mair S., Munz M., Sonnleitner-Heglmeier A., Steindl-Schönhuber T.",
+            "index": "3. Prüfungstermin"
+          }
+        ]
+      },
+      "740537": {
+        "name": "VO Radiopharmazie",
+        "typ": "VO",
+        "exams": [
+          {
+            "datum": "Mo 01.02.2027  10.30–11.30",
+            "ort": "L.EG.220 L.EG.220",
+            "index": "1. Prüfungstermin"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Zugangsdaten – NIEMALS hochladen!
+.env
+
+# Lokale Logs
+scraper.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo

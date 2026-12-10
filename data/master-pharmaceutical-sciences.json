@@ -1,0 +1,278 @@
+{
+  "timestamp": "2026-12-10T09:34:13.159981",
+  "semester_id": "26W",
+  "modules": {
+    "Pflichtmodule (80 ECTS-AP) › Pflichtmodul 1: Einführung (7,5 ECTS, 5 SSt.)": {
+      "740810": {
+        "name": "VO Vom medizinischen Bedarf zum zugelassenen Medikament",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740810-0",
+            "anmeldezeitraum": "13.10.2026 00:00 – 30.10.2026 23:59",
+            "datum": "Di 03.11.2026  10.00–12.00",
+            "zeit": "10:00",
+            "ort": "OpenOLAT",
+            "pruefer": "Ahlijanian M., Kirchlechner T., Laslop A., Striessnig J.",
+            "index": "OLAT Online Test 1"
+          },
+          {
+            "gruppe": "740810-0",
+            "anmeldezeitraum": "03.11.2026 12:00 – 16.11.2026 23:59",
+            "datum": "Mi 18.11.2026  10.00–12.00",
+            "zeit": "10:00",
+            "ort": "OpenOLAT Online",
+            "pruefer": "Ahlijanian M., Kirchlechner T., Laslop A., Striessnig J.",
+            "index": "OLAT Online Test 2"
+          }
+        ]
+      },
+      "740811": {
+        "name": "VO Ausgewählte Themen zu naturwissenschaftlichen Grundlagen: Pharmacology",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740811-0",
+            "anmeldezeitraum": "20.10.2026 00:00 – 06.11.2026 23:59",
+            "datum": "Di 10.11.2026  08.30–10.30",
+            "zeit": "8:30",
+            "ort": "L.03.121",
+            "pruefer": "Schwarzer C., Striessnig J.",
+            "index": "Exam 1."
+          },
+          {
+            "gruppe": "740811-0",
+            "anmeldezeitraum": "11.11.2026 00:00 – 27.11.2026 23:59",
+            "datum": "Mi 02.12.2026  08.30–10.30",
+            "zeit": "8:30",
+            "ort": "L.03.112",
+            "pruefer": "Schwarzer C., Striessnig J.",
+            "index": "Exam 2."
+          }
+        ]
+      },
+      "740812": {
+        "name": "VO Ausgewählte Themen zu naturwissenschaftlichen Grundlagen: Elective pharmaceutical manufacturing and biotechnology",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740812-0",
+            "anmeldezeitraum": "20.10.2026 00:00 – 06.11.2026 23:59",
+            "datum": "Di 10.11.2026  08.30–10.30",
+            "zeit": "08:30",
+            "ort": "L.03.121",
+            "pruefer": "Braun D., Fürtinger S.",
+            "index": "Prüfungstermin"
+          },
+          {
+            "gruppe": "740812-0",
+            "anmeldezeitraum": "11.11.2026 00:00 – 27.11.2026 23:59",
+            "datum": "Mi 02.12.2026  08.30–10.30",
+            "zeit": "8:30",
+            "ort": "L.03.112",
+            "pruefer": "Braun D., Fürtinger S.",
+            "index": "Prüfung"
+          }
+        ]
+      },
+      "740813": {
+        "name": "VO Ausgewählte Themen zu naturwissenschaftlichen Grundlagen: chemistry and analytics",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740813-0",
+            "anmeldezeitraum": "20.10.2026 00:00 – 06.11.2026 23:59",
+            "datum": "Di 10.11.2026  08.30–10.30",
+            "zeit": "08:30",
+            "ort": "L.03.121",
+            "pruefer": "Cziferszky M., Ganzera M.",
+            "index": "Prüfungstermin"
+          },
+          {
+            "gruppe": "740813-0",
+            "anmeldezeitraum": "11.11.2026 00:00 – 27.11.2026 23:59",
+            "datum": "Mi 02.12.2026  08.30–10.30",
+            "zeit": "8:30",
+            "ort": "L.03.112",
+            "pruefer": "Cziferszky M., Ganzera M.",
+            "index": "Prüfung"
+          }
+        ]
+      },
+      "740814": {
+        "name": "VO Ausgewählte Themen zu naturwissenschaftlichen Grundlagen: genetics",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740814-0",
+            "anmeldezeitraum": "20.10.2026 00:00 – 06.11.2026 23:59",
+            "datum": "Di 10.11.2026  08.30–10.30",
+            "zeit": "08:30",
+            "ort": "L.03.121",
+            "pruefer": "Bodner M.",
+            "index": "Prüfungstermin"
+          },
+          {
+            "gruppe": "740814-0",
+            "anmeldezeitraum": "11.11.2026 00:00 – 27.11.2026 23:59",
+            "datum": "Mi 02.12.2026  08.30–10.30",
+            "zeit": "8:30",
+            "ort": "L.03.112",
+            "pruefer": "Bodner M.",
+            "index": "Prüfung"
+          }
+        ]
+      },
+      "740815": {
+        "name": "SE Aspekte des Geschlechts und der Diversität in der Arzneimittelentwicklung und -anwendung",
+        "typ": "SE",
+        "exams": []
+      }
+    },
+    "Pflichtmodule (80 ECTS-AP) › Pflichtmodul 2: Präklinische Forschung und Entwicklung (15 ECTS-AP, 9 SSt.)": {
+      "740816": {
+        "name": "VO Zelluläre Signalwege und Physiologie von Wirkstofftargets",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740816-0",
+            "anmeldezeitraum": "05.11.2026 00:00 – 23.11.2026 23:59",
+            "datum": "Do 26.11.2026  15.00–16.30",
+            "zeit": "15:00",
+            "ort": "L.03.112",
+            "pruefer": "Farhan H., Hengst L., Torres Quesada O., Valovka T.",
+            "index": "Exam 1."
+          },
+          {
+            "gruppe": "740816-0",
+            "anmeldezeitraum": "27.11.2026 00:00 – 15.12.2026 23:59",
+            "datum": "Fr 18.12.2026  10.30–12.00",
+            "zeit": "10:30",
+            "ort": "L.03.112",
+            "pruefer": "Farhan H., Hengst L., Torres Quesada O., Valovka T.",
+            "index": "Exam 2."
+          }
+        ]
+      },
+      "740817": {
+        "name": "VO Mechanismen der Arzneimittelwirkung",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740817-0",
+            "anmeldezeitraum": "26.10.2026 00:00 – 11.11.2026 23:59",
+            "datum": "Mo 16.11.2026  11.00–12.30",
+            "zeit": "11:00",
+            "ort": "L.03.112",
+            "pruefer": "Schwarzer C., Striessnig J.",
+            "index": "Exam 1."
+          },
+          {
+            "gruppe": "740817-0",
+            "anmeldezeitraum": "23.11.2026 00:00 – 10.12.2026 23:59",
+            "datum": "Mo 14.12.2026  13.30–15.00",
+            "zeit": "13:30",
+            "ort": "L.03.112",
+            "pruefer": "Schwarzer C., Striessnig J.",
+            "index": "Exam 2."
+          }
+        ]
+      },
+      "740818": {
+        "name": "VO Präklinische Pharmakologie",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740818-0",
+            "anmeldezeitraum": "14.12.2026 00:00 – 04.01.2027 23:59",
+            "datum": "Do 07.01.2027  13.30–15.00",
+            "zeit": "13:30",
+            "ort": "L.03.112 CCB",
+            "pruefer": "Blust V., Kähler S., Paparella M., Santos Sierra S., Schröter A., Schwarzer C., Sporer E., Striessnig J., Winkler S.",
+            "index": "Exam 1."
+          }
+        ]
+      },
+      "740819": {
+        "name": "UE Präklinische Pharmakologie",
+        "typ": "UE",
+        "exams": []
+      }
+    },
+    "Pflichtmodule (80 ECTS-AP) › Pflichtmodul 3: Qualitätsaspekte von Prüfpräparaten (7,5 ECTS-AP, 5 SSt.)": {
+      "740820": {
+        "name": "VO Wirkstoffdesign, Produktion und Qualitätskontrolle von Arzneimitteln",
+        "typ": "VO",
+        "exams": [
+          {
+            "gruppe": "740820-0",
+            "anmeldezeitraum": "04.01.2027 00:00 – 21.01.2027 23:59",
+            "datum": "Mo 25.01.2027  10.30–12.00",
+            "zeit": "10:30",
+            "ort": "L.03.112 CCB",
+            "pruefer": "Braun D., Fürtinger S., Ganzera M., Spetea M., Sporer E., Wollmann G.",
+            "index": "Exam 1."
+          }
+        ]
+      },
+      "740821": {
+        "name": "UE Arzneimittelanalytik und Validierungsparameter",
+        "typ": "UE",
+        "exams": []
+      }
+    },
+    "Pflichtmodule (80 ECTS-AP) › Pflichtmodul 8: Antrag auf klinische Prüfung und Zulassung (15 ECTS-AP, 7 SSt.)": {
+      "740822": {
+        "name": "SE Anträge auf klinische Prüfungen und die Zulassung für ein neues Arzneimittel",
+        "typ": "SE",
+        "exams": []
+      },
+      "740823": {
+        "name": "UE Wissenschaftliche Beratung (Scientific Advice)",
+        "typ": "UE",
+        "exams": []
+      },
+      "740824": {
+        "name": "VU Gesundheitstechnologische Bewertung, Pharmakoökonomie, Erstattungsrichtlinien",
+        "typ": "VU",
+        "exams": []
+      }
+    },
+    "Pflichtmodule (80 ECTS-AP) › Pflichtmodul 9: Vorbereitung Masterarbeit (2,5 ECTS-AP, 0,5 SSt.)": {
+      "740876": {
+        "name": "SE Einführung in das wissenschaftliche Arbeiten",
+        "typ": "SE",
+        "exams": [
+          {
+            "gruppe": "740876-0",
+            "anmeldezeitraum": "01.09.2026 00:00 – 14.12.2026 23:59",
+            "datum": "",
+            "pruefer": "Decristoforo C., Striessnig J."
+          }
+        ]
+      }
+    },
+    "Wahlmodule (15 ECTS-AP) › Wahlmodul 1: Praxis in der Industrie (15 ECTS-AP)": {
+      "740875": {
+        "name": "SE Praxis in der Industrie oder ähnlichen Institutionen",
+        "typ": "SE",
+        "exams": [
+          {
+            "gruppe": "740875-0",
+            "anmeldezeitraum": "01.09.2026 00:00 – 14.12.2026 23:59",
+            "pruefer": "Decristoforo C., Passecker J., Striessnig J."
+          },
+          {
+            "gruppe": "740875-0",
+            "anmeldezeitraum": "09.10.2026 00:00 – 27.10.2026 23:59",
+            "datum": "Fr 30.10.2026  09.00–10.30",
+            "zeit": "09:00",
+            "ort": "SR 60408",
+            "pruefer": "Decristoforo C., Passecker J., Striessnig J.",
+            "index": "Presentation"
+          }
+        ]
+      }
+    }
+  }
+}
