@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T09:33:35.754120",
+  "timestamp": "2026-12-11T22:58:53.726507",
   "semester_id": "26W",
   "modules": {
     "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 1: Biochemie und Molekularbiologie (2,5 ECTS-AP, 3 SSt. )": {
@@ -258,6 +258,15 @@
             "ort": "M.EG.180",
             "pruefer": "Weidmann A.",
             "index": "2. Prüfungstermin"
+          },
+          {
+            "gruppe": "740531-0",
+            "anmeldezeitraum": "01.02.2027 00:00 – 02.03.2027 23:59",
+            "datum": "Fr 05.03.2027  08.30–09.30",
+            "zeit": "08.30 Uhr",
+            "ort": "L.01.220",
+            "pruefer": "Weidmann A.",
+            "index": "3. Prüfungstermin"
           }
         ]
       },
