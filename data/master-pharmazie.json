@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T20:59:43.838348",
+  "timestamp": "2026-12-15T00:49:03.328317",
   "semester_id": "26W",
   "modules": {
     "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 1: Biochemie und Molekularbiologie (2,5 ECTS-AP, 3 SSt. )": {
@@ -273,54 +273,12 @@
       "740532": {
         "name": "SE Arzneimitteltherapiesicherheit (3 Gruppen)",
         "typ": "SE",
-        "exams": [
-          {
-            "gruppe": "740532-0",
-            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
-            "pruefer": "Hochhold D., Weidmann A."
-          },
-          {
-            "gruppe": "740532-1",
-            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
-            "pruefer": "Hochhold D., Weidmann A."
-          },
-          {
-            "gruppe": "740532-2",
-            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
-            "pruefer": "Hochhold D., Weidmann A."
-          },
-          {
-            "gruppe": "740532-3",
-            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
-            "pruefer": "Hochhold D., Weidmann A."
-          }
-        ]
+        "exams": []
       },
       "740533": {
         "name": "UE Arzneimitteltherapiesicherheit (3 Gruppen)",
         "typ": "UE",
-        "exams": [
-          {
-            "gruppe": "740533-0",
-            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
-            "pruefer": "Hochhold D."
-          },
-          {
-            "gruppe": "740533-1",
-            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
-            "pruefer": "Hochhold D."
-          },
-          {
-            "gruppe": "740533-2",
-            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
-            "pruefer": "Hochhold D."
-          },
-          {
-            "gruppe": "740533-3",
-            "anmeldezeitraum": "01.09.2026 00:00 – 14.10.2026 23:59",
-            "pruefer": "Hochhold D."
-          }
-        ]
+        "exams": []
       }
     },
     "Wahlmodule (15 ECTS-AP) › Wahmodul 1: Therapieindividualisierung in speziellen Patientinnen- und Patientengruppen / personalisierte Arzneitherapie (5 ECTS-AP; 2,5 SSt.)": {
