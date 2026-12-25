@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T13:23:43.599051",
+  "timestamp": "2026-12-25T13:12:16.209317",
   "semester_id": "26W",
   "modules": {
     "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 1: Biochemie und Molekularbiologie (2,5 ECTS-AP, 3 SSt. )": {
@@ -154,15 +154,6 @@
         "name": "VO Gesetzeskunde für Pharmazeutinnen und Pharmazeuten",
         "typ": "VO",
         "exams": [
-          {
-            "gruppe": "740030-0",
-            "anmeldezeitraum": "24.09.2026 00:00 – 25.10.2026 23:59",
-            "datum": "Mi 28.10.2026  16.30–17.30",
-            "zeit": "16.30 Uhr",
-            "ort": "L.EG.220",
-            "pruefer": "Schüllner F.",
-            "index": "Prüfung"
-          },
           {
             "gruppe": "740030-0",
             "anmeldezeitraum": "11.11.2026 00:00 – 12.12.2026 23:59",
