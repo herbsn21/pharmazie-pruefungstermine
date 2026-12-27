@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T12:35:01.068460",
+  "timestamp": "2026-12-27T12:47:32.715350",
   "semester_id": "26W",
   "modules": {
     "Pflichtmodule (80 ECTS-AP) › Pflichtmodul 1: Einführung (7,5 ECTS, 5 SSt.)": {
@@ -260,15 +260,6 @@
             "gruppe": "740875-0",
             "anmeldezeitraum": "01.09.2026 00:00 – 14.12.2026 23:59",
             "pruefer": "Decristoforo C., Passecker J., Striessnig J."
-          },
-          {
-            "gruppe": "740875-0",
-            "anmeldezeitraum": "09.10.2026 00:00 – 27.10.2026 23:59",
-            "datum": "Fr 30.10.2026  09.00–10.30",
-            "zeit": "09:00",
-            "ort": "SR 60408",
-            "pruefer": "Decristoforo C., Passecker J., Striessnig J.",
-            "index": "Presentation"
           },
           {
             "gruppe": "740875-0",
