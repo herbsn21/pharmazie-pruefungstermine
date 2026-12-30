@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T14:40:24.817965",
+  "timestamp": "2026-12-30T13:47:36.074883",
   "semester_id": "26W",
   "modules": {
     "Pflichtmodule (80 ECTS-AP) › Pflichtmodul 1: Einführung (7,5 ECTS, 5 SSt.)": {
@@ -7,15 +7,6 @@
         "name": "VO Vom medizinischen Bedarf zum zugelassenen Medikament",
         "typ": "VO",
         "exams": [
-          {
-            "gruppe": "740810-0",
-            "anmeldezeitraum": "13.10.2026 00:00 – 30.10.2026 23:59",
-            "datum": "Di 03.11.2026  10.00–12.00",
-            "zeit": "10:00",
-            "ort": "OpenOLAT",
-            "pruefer": "Ahlijanian M., Kirchlechner T., Laslop A., Striessnig J.",
-            "index": "OLAT Online Test 1"
-          },
           {
             "gruppe": "740810-0",
             "anmeldezeitraum": "03.11.2026 12:00 – 16.11.2026 23:59",
