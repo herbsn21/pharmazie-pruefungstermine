@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T13:46:57.297561",
+  "timestamp": "2026-12-31T13:58:57.354629",
   "semester_id": "26W",
   "modules": {
     "Pflichtmodule (85 ECTS-AP) › Pflichtmodul 1: Biochemie und Molekularbiologie (2,5 ECTS-AP, 3 SSt. )": {
@@ -14,11 +14,6 @@
         "name": "VO Biogene Arzneimittel",
         "typ": "VO",
         "exams": [
-          {
-            "gruppe": "740230-0",
-            "anmeldezeitraum": "01.09.2026 00:00 – 31.10.2026 23:59",
-            "pruefer": "Moser S."
-          },
           {
             "gruppe": "740230-0",
             "anmeldezeitraum": "13.01.2027 00:00 – 12.02.2027 23:59",
