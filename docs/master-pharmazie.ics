@@ -26,1590 +26,952 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:54818ae72040643252dc@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270215T100000
-DTEND;TZID=Europe/Vienna:20270215T110000
-SUMMARY:Prüfung: VO Biogene Arzneimittel
-DESCRIPTION:LV-Nr. 740230\nModul: Pflichtmodul 2: Pharmakognosie - Biogene 
- Arzneimittel (12\,5 ECTS-AP\, 8 SSt.)\n1. Prüfungstermin\nAnmeldung: 13.0
- 1.2027 00:00 – 12.02.2027 23:59\nPrüfer/in: Moser S.\nhttps://lfuonline
- .uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740230
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740230
-CATEGORIES:Prüfung
-LOCATION:M.EG.180
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Biogene Arzneimittel
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a207263b329c86f2fafa@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270212T234400
-DTEND;TZID=Europe/Vienna:20270212T235900
-SUMMARY:Anmeldeschluss: VO Biogene Arzneimittel (Prüfung am 15.02.2027)
-DESCRIPTION:Anmeldung möglich ab 13.01.2027 00:00 bis 12.02.2027 23:59 Uhr
- \nLV-Nr. 740230\nModul: Pflichtmodul 2: Pharmakognosie - Biogene Arzneimit
- tel (12\,5 ECTS-AP\, 8 SSt.)\n1. Prüfungstermin\nAnmeldung: 13.01.2027 00
- :00 – 12.02.2027 23:59\nPrüfer/in: Moser S.\nhttps://lfuonline.uibk.ac.
- at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740230
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740230
+UID:1cf92ac0be16b05844b8@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VU Biochemische und molekularbiologische Übungen (
+ 3 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740690\nModul: Pflichtmodul 1: Biochemie und Molekularbiologie (2
+ \,5 ECTS-AP\, 3 SSt. )\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\n
+ Prüfer/in: Platzhalter E.\, Platzhalter KV Univ.-Ass. (.\, Timpen L.\nhtt
+ ps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&lvnr_i
+ d_in=740690
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740690
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Biogene Arzneimittel endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für VU Biochemische und molekularbiologische Übunge
+ n (3 Gruppen) endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Biogene Arzneimittel endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für VU Biochemische und molekularbiologische Übunge
+ n (3 Gruppen) endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:28ce9db68d69c6a80a55@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270331T100000
-DTEND;TZID=Europe/Vienna:20270331T110000
-SUMMARY:Prüfung: VO Biogene Arzneimittel
-DESCRIPTION:LV-Nr. 740230\nModul: Pflichtmodul 2: Pharmakognosie - Biogene 
- Arzneimittel (12\,5 ECTS-AP\, 8 SSt.)\n2. Prüfungstermin\nAnmeldung: 25.0
- 2.2027 00:00 – 26.03.2027 23:59\nPrüfer/in: Moser S.\nhttps://lfuonline
- .uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740230
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740230
-CATEGORIES:Prüfung
-LOCATION:M.EG.180
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Biogene Arzneimittel
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e0513097e4b91f66e413@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270326T234400
-DTEND;TZID=Europe/Vienna:20270326T235900
-SUMMARY:Anmeldeschluss: VO Biogene Arzneimittel (Prüfung am 31.03.2027)
-DESCRIPTION:Anmeldung möglich ab 25.02.2027 00:00 bis 26.03.2027 23:59 Uhr
- \nLV-Nr. 740230\nModul: Pflichtmodul 2: Pharmakognosie - Biogene Arzneimit
- tel (12\,5 ECTS-AP\, 8 SSt.)\n2. Prüfungstermin\nAnmeldung: 25.02.2027 00
- :00 – 26.03.2027 23:59\nPrüfer/in: Moser S.\nhttps://lfuonline.uibk.ac.
- at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740230
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740230
+UID:6547a785315598a5584f@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VU Biochemische und molekularbiologische Übungen (
+ 3 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740690\nModul: Pflichtmodul 1: Biochemie und Molekularbiologie (2
+ \,5 ECTS-AP\, 3 SSt. )\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\n
+ Prüfer/in: Platzhalter E.\, Platzhalter KV Univ.-Ass. (.\, Timpen L.\nhtt
+ ps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&lvnr_i
+ d_in=740690
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740690
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Biogene Arzneimittel endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für VU Biochemische und molekularbiologische Übunge
+ n (3 Gruppen) endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Biogene Arzneimittel endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für VU Biochemische und molekularbiologische Übunge
+ n (3 Gruppen) endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c17c9c87b95582f81b14@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270203T090000
-DTEND;TZID=Europe/Vienna:20270203T103000
-SUMMARY:Prüfung: VO Arzneitherapie und klinische Pharmazie I
-DESCRIPTION:LV-Nr. 740430\nModul: Pflichtmodul 3: Pharmakologie und Arzneit
- herapie I (10 ECTS-AP\; 5 SSt.)\nAnmeldung: 03.01.2027 00:00 – 27.01.202
- 7 23:59\nPrüfer/in: Belkacemi A.\, Sartori S.\, Singewald N.\nHinweis: 1.
-  Prüfungstermin\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details
- ?sem_id_in=26W&lvnr_id_in=740430
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740430
-CATEGORIES:Prüfung
-LOCATION:M.EG.180/L.EG.200
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneitherapie und klinische Pharmazie I
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:df46f4229b5e14ed346a@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270127T234400
-DTEND;TZID=Europe/Vienna:20270127T235900
-SUMMARY:Anmeldeschluss: VO Arzneitherapie und klinische Pharmazie I (Prüfu
- ng am 03.02.2027)
-DESCRIPTION:Anmeldung möglich ab 03.01.2027 00:00 bis 27.01.2027 23:59 Uhr
- \nLV-Nr. 740430\nModul: Pflichtmodul 3: Pharmakologie und Arzneitherapie I
-  (10 ECTS-AP\; 5 SSt.)\nAnmeldung: 03.01.2027 00:00 – 27.01.2027 23:59\n
- Prüfer/in: Belkacemi A.\, Sartori S.\, Singewald N.\nHinweis: 1. Prüfung
- stermin\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_i
- n=26W&lvnr_id_in=740430
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740430
+UID:8db837bddc85db34b098@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VU Biochemische und molekularbiologische Übungen (
+ 3 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740690\nModul: Pflichtmodul 1: Biochemie und Molekularbiologie (2
+ \,5 ECTS-AP\, 3 SSt. )\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\n
+ Prüfer/in: Platzhalter E.\, Platzhalter KV Univ.-Ass. (.\, Timpen L.\nhtt
+ ps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&lvnr_i
+ d_in=740690
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740690
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie I ende
- t in 3 Tag(en)
+DESCRIPTION:Anmeldung für VU Biochemische und molekularbiologische Übunge
+ n (3 Gruppen) endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie I ende
- t in 1 Tag(en)
+DESCRIPTION:Anmeldung für VU Biochemische und molekularbiologische Übunge
+ n (3 Gruppen) endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d354a224b5dd31014c48@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270224T090000
-DTEND;TZID=Europe/Vienna:20270224T103000
-SUMMARY:Prüfung: VO Arzneitherapie und klinische Pharmazie I
-DESCRIPTION:LV-Nr. 740430\nModul: Pflichtmodul 3: Pharmakologie und Arzneit
- herapie I (10 ECTS-AP\; 5 SSt.)\nAnmeldung: 24.01.2027 00:00 – 17.02.202
- 7 23:59\nPrüfer/in: Belkacemi A.\, Sartori S.\, Singewald N.\nHinweis: 2.
-  Prüfungstermin\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details
- ?sem_id_in=26W&lvnr_id_in=740430
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740430
-CATEGORIES:Prüfung
-LOCATION:M.EG.180/L.EG.200
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneitherapie und klinische Pharmazie I
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:19eb5ba0daeec7f890aa@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270217T234400
-DTEND;TZID=Europe/Vienna:20270217T235900
-SUMMARY:Anmeldeschluss: VO Arzneitherapie und klinische Pharmazie I (Prüfu
- ng am 24.02.2027)
-DESCRIPTION:Anmeldung möglich ab 24.01.2027 00:00 bis 17.02.2027 23:59 Uhr
- \nLV-Nr. 740430\nModul: Pflichtmodul 3: Pharmakologie und Arzneitherapie I
-  (10 ECTS-AP\; 5 SSt.)\nAnmeldung: 24.01.2027 00:00 – 17.02.2027 23:59\n
- Prüfer/in: Belkacemi A.\, Sartori S.\, Singewald N.\nHinweis: 2. Prüfung
- stermin\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_i
- n=26W&lvnr_id_in=740430
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740430
+UID:9730dbe1a3f2f278edcf@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VO Pharmazeutische Technologie II
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740339\nModul: Pflichtmodul 5: Pharmazeutische Technologie (5 ECT
+ S-AP\; 2 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\nPrüfer/
+ in: Bernkop-Schnürch A.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv
+ .details?sem_id_in=27S&lvnr_id_in=740339
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740339
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie I ende
- t in 3 Tag(en)
-TRIGGER:-P3D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie I ende
- t in 1 Tag(en)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f7ab45f3f245c63c1b65@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270322T090000
-DTEND;TZID=Europe/Vienna:20270322T110000
-SUMMARY:Prüfung: VO Arzneitherapie und klinische Pharmazie I
-DESCRIPTION:LV-Nr. 740430\nModul: Pflichtmodul 3: Pharmakologie und Arzneit
- herapie I (10 ECTS-AP\; 5 SSt.)\n3. Prüfungstermin\nAnmeldung: 22.02.2027
-  00:00 – 15.03.2027 23:59\nPrüfer/in: Belkacemi A.\, Sartori S.\, Singe
- wald N.\nHinweis: 3. Prüfungstermin\nhttps://lfuonline.uibk.ac.at/public/
- lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740430
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740430
-CATEGORIES:Prüfung
-LOCATION:M.EG.180/L.EG.200
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneitherapie und klinische Pharmazie I
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c9c39bc535fc001dd575@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270315T234400
-DTEND;TZID=Europe/Vienna:20270315T235900
-SUMMARY:Anmeldeschluss: VO Arzneitherapie und klinische Pharmazie I (Prüfu
- ng am 22.03.2027)
-DESCRIPTION:Anmeldung möglich ab 22.02.2027 00:00 bis 15.03.2027 23:59 Uhr
- \nLV-Nr. 740430\nModul: Pflichtmodul 3: Pharmakologie und Arzneitherapie I
-  (10 ECTS-AP\; 5 SSt.)\n3. Prüfungstermin\nAnmeldung: 22.02.2027 00:00 
- – 15.03.2027 23:59\nPrüfer/in: Belkacemi A.\, Sartori S.\, Singewald N.
- \nHinweis: 3. Prüfungstermin\nhttps://lfuonline.uibk.ac.at/public/lfuonli
- ne_lv.details?sem_id_in=26W&lvnr_id_in=740430
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740430
-CATEGORIES:Anmeldung
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie I ende
- t in 3 Tag(en)
-TRIGGER:-P3D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie I ende
- t in 1 Tag(en)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:76d4c4bbb253576e3bd6@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270628T090000
-DTEND;TZID=Europe/Vienna:20270628T103000
-SUMMARY:Prüfung: VO Arzneitherapie und klinische Pharmazie I
-DESCRIPTION:LV-Nr. 740430\nModul: Pflichtmodul 3: Pharmakologie und Arzneit
- herapie I (10 ECTS-AP\; 5 SSt.)\nAnmeldung: 28.05.2027 00:00 – 21.06.202
- 7 23:59\nPrüfer/in: Belkacemi A.\, Sartori S.\, Singewald N.\nHinweis: 4.
-  Prüfungstermin\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details
- ?sem_id_in=26W&lvnr_id_in=740430
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740430
-CATEGORIES:Prüfung
-LOCATION:M.EG.180/L.EG.200
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneitherapie und klinische Pharmazie I
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6c224c741dcca23f985f@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270621T234400
-DTEND;TZID=Europe/Vienna:20270621T235900
-SUMMARY:Anmeldeschluss: VO Arzneitherapie und klinische Pharmazie I (Prüfu
- ng am 28.06.2027)
-DESCRIPTION:Anmeldung möglich ab 28.05.2027 00:00 bis 21.06.2027 23:59 Uhr
- \nLV-Nr. 740430\nModul: Pflichtmodul 3: Pharmakologie und Arzneitherapie I
-  (10 ECTS-AP\; 5 SSt.)\nAnmeldung: 28.05.2027 00:00 – 21.06.2027 23:59\n
- Prüfer/in: Belkacemi A.\, Sartori S.\, Singewald N.\nHinweis: 4. Prüfung
- stermin\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_i
- n=26W&lvnr_id_in=740430
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740430
-CATEGORIES:Anmeldung
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie I ende
- t in 3 Tag(en)
-TRIGGER:-P3D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie I ende
- t in 1 Tag(en)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6b0dc6ad688e078e20c3@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270927T090000
-DTEND;TZID=Europe/Vienna:20270927T103000
-SUMMARY:Prüfung: VO Arzneitherapie und klinische Pharmazie I
-DESCRIPTION:LV-Nr. 740430\nModul: Pflichtmodul 3: Pharmakologie und Arzneit
- herapie I (10 ECTS-AP\; 5 SSt.)\nAnmeldung: 27.08.2027 00:00 – 20.09.202
- 7 23:59\nPrüfer/in: Belkacemi A.\, Sartori S.\, Singewald N.\nHinweis: 5.
-  Prüfungstermin\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details
- ?sem_id_in=26W&lvnr_id_in=740430
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740430
-CATEGORIES:Prüfung
-LOCATION:M.EG.180/L.EG.200
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneitherapie und klinische Pharmazie I
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c3bd175ac185b791a9a6@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270920T234400
-DTEND;TZID=Europe/Vienna:20270920T235900
-SUMMARY:Anmeldeschluss: VO Arzneitherapie und klinische Pharmazie I (Prüfu
- ng am 27.09.2027)
-DESCRIPTION:Anmeldung möglich ab 27.08.2027 00:00 bis 20.09.2027 23:59 Uhr
- \nLV-Nr. 740430\nModul: Pflichtmodul 3: Pharmakologie und Arzneitherapie I
-  (10 ECTS-AP\; 5 SSt.)\nAnmeldung: 27.08.2027 00:00 – 20.09.2027 23:59\n
- Prüfer/in: Belkacemi A.\, Sartori S.\, Singewald N.\nHinweis: 5. Prüfung
- stermin\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_i
- n=26W&lvnr_id_in=740430
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740430
-CATEGORIES:Anmeldung
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie I ende
- t in 3 Tag(en)
-TRIGGER:-P3D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie I ende
- t in 1 Tag(en)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1cd4989b4e302f8f408f@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270127T100000
-DTEND;TZID=Europe/Vienna:20270127T113000
-SUMMARY:Prüfung: VO Medizinische Chemie
-DESCRIPTION:LV-Nr. 740130\nModul: Pflichtmodul 4: Medizinische Chemie (5 EC
- TS-AP\, 2 SSt.)\n1. Prüfungstermin\nAnmeldung: 03.12.2026 14:00 – 24.01
- .2027 23:59\nPrüfer/in: Liedl K.\nhttps://lfuonline.uibk.ac.at/public/lfu
- online_lv.details?sem_id_in=26W&lvnr_id_in=740130
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740130
-CATEGORIES:Prüfung
-LOCATION:M.EG.180
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Medizinische Chemie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c7d110c9063595fe24ca@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270124T234400
-DTEND;TZID=Europe/Vienna:20270124T235900
-SUMMARY:Anmeldeschluss: VO Medizinische Chemie (Prüfung am 27.01.2027)
-DESCRIPTION:Anmeldung möglich ab 03.12.2026 14:00 bis 24.01.2027 23:59 Uhr
- \nLV-Nr. 740130\nModul: Pflichtmodul 4: Medizinische Chemie (5 ECTS-AP\, 2
-  SSt.)\n1. Prüfungstermin\nAnmeldung: 03.12.2026 14:00 – 24.01.2027 23:
- 59\nPrüfer/in: Liedl K.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv
- .details?sem_id_in=26W&lvnr_id_in=740130
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740130
-CATEGORIES:Anmeldung
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Medizinische Chemie endet in 3 Tag(en)
-TRIGGER:-P3D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Medizinische Chemie endet in 1 Tag(en)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:addc6468ae88f364fd43@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270211T123000
-DTEND;TZID=Europe/Vienna:20270211T140000
-SUMMARY:Prüfung: VO Medizinische Chemie
-DESCRIPTION:LV-Nr. 740130\nModul: Pflichtmodul 4: Medizinische Chemie (5 EC
- TS-AP\, 2 SSt.)\n2. Prüfungstermin\nAnmeldung: 07.01.2027 00:00 – 08.02
- .2027 23:59\nPrüfer/in: Liedl K.\nhttps://lfuonline.uibk.ac.at/public/lfu
- online_lv.details?sem_id_in=26W&lvnr_id_in=740130
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740130
-CATEGORIES:Prüfung
-LOCATION:Hörsaal 7
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Medizinische Chemie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:3f23e7ce7d6e17ae9ec3@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270208T234400
-DTEND;TZID=Europe/Vienna:20270208T235900
-SUMMARY:Anmeldeschluss: VO Medizinische Chemie (Prüfung am 11.02.2027)
-DESCRIPTION:Anmeldung möglich ab 07.01.2027 00:00 bis 08.02.2027 23:59 Uhr
- \nLV-Nr. 740130\nModul: Pflichtmodul 4: Medizinische Chemie (5 ECTS-AP\, 2
-  SSt.)\n2. Prüfungstermin\nAnmeldung: 07.01.2027 00:00 – 08.02.2027 23:
- 59\nPrüfer/in: Liedl K.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv
- .details?sem_id_in=26W&lvnr_id_in=740130
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740130
-CATEGORIES:Anmeldung
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Medizinische Chemie endet in 3 Tag(en)
-TRIGGER:-P3D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Medizinische Chemie endet in 1 Tag(en)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:afaf6c3d2749f797dd29@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20261215T163000
-DTEND;TZID=Europe/Vienna:20261215T173000
-SUMMARY:Prüfung: VO Gesetzeskunde für Pharmazeutinnen und Pharmazeuten
-DESCRIPTION:LV-Nr. 740030\nModul: Pflichtmodul 10: Pharmazeutische Praxis (
- 2\,5 ECTS-AP\; 2 SSt.)\nPrüfung\nAnmeldung: 11.11.2026 00:00 – 12.12.20
- 26 23:59\nPrüfer/in: Schüllner F.\nhttps://lfuonline.uibk.ac.at/public/l
- fuonline_lv.details?sem_id_in=26W&lvnr_id_in=740030
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740030
-CATEGORIES:Prüfung
-LOCATION:L.EG.220
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Gesetzeskunde für Pharmazeutinnen und Phar
- mazeuten
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:320ebd84bd4c7162036a@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20261212T234400
-DTEND;TZID=Europe/Vienna:20261212T235900
-SUMMARY:Anmeldeschluss: VO Gesetzeskunde für Pharmazeutinnen und Pharmazeu
- ten (Prüfung am 15.12.2026)
-DESCRIPTION:Anmeldung möglich ab 11.11.2026 00:00 bis 12.12.2026 23:59 Uhr
- \nLV-Nr. 740030\nModul: Pflichtmodul 10: Pharmazeutische Praxis (2\,5 ECTS
- -AP\; 2 SSt.)\nPrüfung\nAnmeldung: 11.11.2026 00:00 – 12.12.2026 23:59\
- nPrüfer/in: Schüllner F.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_
- lv.details?sem_id_in=26W&lvnr_id_in=740030
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740030
-CATEGORIES:Anmeldung
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Gesetzeskunde für Pharmazeutinnen und Pharma
- zeuten endet in 3 Tag(en)
-TRIGGER:-P3D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Gesetzeskunde für Pharmazeutinnen und Pharma
- zeuten endet in 1 Tag(en)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9d2e012ed9933cc14201@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270126T163000
-DTEND;TZID=Europe/Vienna:20270126T173000
-SUMMARY:Prüfung: VO Gesetzeskunde für Pharmazeutinnen und Pharmazeuten
-DESCRIPTION:LV-Nr. 740030\nModul: Pflichtmodul 10: Pharmazeutische Praxis (
- 2\,5 ECTS-AP\; 2 SSt.)\nPrüfung\nAnmeldung: 16.12.2026 00:00 – 22.01.20
- 27 23:59\nPrüfer/in: Schüllner F.\nhttps://lfuonline.uibk.ac.at/public/l
- fuonline_lv.details?sem_id_in=26W&lvnr_id_in=740030
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740030
-CATEGORIES:Prüfung
-LOCATION:L.EG.220
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Gesetzeskunde für Pharmazeutinnen und Phar
- mazeuten
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:eea015981f77d740ad44@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270122T234400
-DTEND;TZID=Europe/Vienna:20270122T235900
-SUMMARY:Anmeldeschluss: VO Gesetzeskunde für Pharmazeutinnen und Pharmazeu
- ten (Prüfung am 26.01.2027)
-DESCRIPTION:Anmeldung möglich ab 16.12.2026 00:00 bis 22.01.2027 23:59 Uhr
- \nLV-Nr. 740030\nModul: Pflichtmodul 10: Pharmazeutische Praxis (2\,5 ECTS
- -AP\; 2 SSt.)\nPrüfung\nAnmeldung: 16.12.2026 00:00 – 22.01.2027 23:59\
- nPrüfer/in: Schüllner F.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_
- lv.details?sem_id_in=26W&lvnr_id_in=740030
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740030
-CATEGORIES:Anmeldung
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Gesetzeskunde für Pharmazeutinnen und Pharma
- zeuten endet in 3 Tag(en)
-TRIGGER:-P3D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Gesetzeskunde für Pharmazeutinnen und Pharma
- zeuten endet in 1 Tag(en)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:0b0e16bb55d5a8d250d4@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20261218T083000
-DTEND;TZID=Europe/Vienna:20261218T093000
-SUMMARY:Prüfung: VO Arzneimitteltherapiesicherheit
-DESCRIPTION:LV-Nr. 740531\nModul: Pflichtmodul 12: Klinische Pharmazie (5 E
- CTS-AP\; 4 SSt.)\n1. Prüfungstermin\nAnmeldung: 09.12.2026 08:15 – 16.1
- 2.2026 23:59\nPrüfer/in: Weidmann A.\nhttps://lfuonline.uibk.ac.at/public
- /lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740531
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740531
-CATEGORIES:Prüfung
-LOCATION:L.EG.200
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneimitteltherapiesicherheit
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:4c2a0d97cb80e991d7db@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20261216T234400
-DTEND;TZID=Europe/Vienna:20261216T235900
-SUMMARY:Anmeldeschluss: VO Arzneimitteltherapiesicherheit (Prüfung am 18.1
- 2.2026)
-DESCRIPTION:Anmeldung möglich ab 09.12.2026 08:15 bis 16.12.2026 23:59 Uhr
- \nLV-Nr. 740531\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
- 4 SSt.)\n1. Prüfungstermin\nAnmeldung: 09.12.2026 08:15 – 16.12.2026 23
- :59\nPrüfer/in: Weidmann A.\nhttps://lfuonline.uibk.ac.at/public/lfuonlin
- e_lv.details?sem_id_in=26W&lvnr_id_in=740531
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740531
-CATEGORIES:Anmeldung
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneimitteltherapiesicherheit endet in 3 Tag
+DESCRIPTION:Anmeldung für VO Pharmazeutische Technologie II endet in 3 Tag
  (en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneimitteltherapiesicherheit endet in 1 Tag
+DESCRIPTION:Anmeldung für VO Pharmazeutische Technologie II endet in 1 Tag
  (en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:957f62b91a0ed66adda5@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270127T083000
-DTEND;TZID=Europe/Vienna:20270127T093000
-SUMMARY:Prüfung: VO Arzneimitteltherapiesicherheit
-DESCRIPTION:LV-Nr. 740531\nModul: Pflichtmodul 12: Klinische Pharmazie (5 E
- CTS-AP\; 4 SSt.)\n2. Prüfungstermin\nAnmeldung: 22.12.2026 00:00 – 25.0
- 1.2027 23:59\nPrüfer/in: Weidmann A.\nhttps://lfuonline.uibk.ac.at/public
- /lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740531
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740531
-CATEGORIES:Prüfung
-LOCATION:M.EG.180
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneimitteltherapiesicherheit
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:882d9cd5ce6af3e2985d@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270125T234400
-DTEND;TZID=Europe/Vienna:20270125T235900
-SUMMARY:Anmeldeschluss: VO Arzneimitteltherapiesicherheit (Prüfung am 27.0
- 1.2027)
-DESCRIPTION:Anmeldung möglich ab 22.12.2026 00:00 bis 25.01.2027 23:59 Uhr
- \nLV-Nr. 740531\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
- 4 SSt.)\n2. Prüfungstermin\nAnmeldung: 22.12.2026 00:00 – 25.01.2027 23
- :59\nPrüfer/in: Weidmann A.\nhttps://lfuonline.uibk.ac.at/public/lfuonlin
- e_lv.details?sem_id_in=26W&lvnr_id_in=740531
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740531
+UID:cd210c9dab34e4450889@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VO Einführung in die Magistrale Arzneimittelherste
+ llung
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740340\nModul: Pflichtmodul 6: Magistrale Arzneimittelherstellung
+  (10 ECTS-AP\; 7 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\n
+ Prüfer/in: Laffleur F.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.
+ details?sem_id_in=27S&lvnr_id_in=740340
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740340
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneimitteltherapiesicherheit endet in 3 Tag
- (en)
+DESCRIPTION:Anmeldung für VO Einführung in die Magistrale Arzneimittelher
+ stellung endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneimitteltherapiesicherheit endet in 1 Tag
- (en)
+DESCRIPTION:Anmeldung für VO Einführung in die Magistrale Arzneimittelher
+ stellung endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a41b5c37111e936e4353@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270305T083000
-DTEND;TZID=Europe/Vienna:20270305T093000
-SUMMARY:Prüfung: VO Arzneimitteltherapiesicherheit
-DESCRIPTION:LV-Nr. 740531\nModul: Pflichtmodul 12: Klinische Pharmazie (5 E
- CTS-AP\; 4 SSt.)\n3. Prüfungstermin\nAnmeldung: 01.02.2027 00:00 – 02.0
- 3.2027 23:59\nPrüfer/in: Weidmann A.\nhttps://lfuonline.uibk.ac.at/public
- /lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740531
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740531
-CATEGORIES:Prüfung
-LOCATION:L.01.220
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneimitteltherapiesicherheit
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:16c8e332d58f73dfea29@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270302T234400
-DTEND;TZID=Europe/Vienna:20270302T235900
-SUMMARY:Anmeldeschluss: VO Arzneimitteltherapiesicherheit (Prüfung am 05.0
- 3.2027)
-DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 02.03.2027 23:59 Uhr
- \nLV-Nr. 740531\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
- 4 SSt.)\n3. Prüfungstermin\nAnmeldung: 01.02.2027 00:00 – 02.03.2027 23
- :59\nPrüfer/in: Weidmann A.\nhttps://lfuonline.uibk.ac.at/public/lfuonlin
- e_lv.details?sem_id_in=26W&lvnr_id_in=740531
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740531
+UID:8502b3a26ce443aa0d8e@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: UE Magistrale Arzneimittelherstellung\, Kurs A (4 G
+ ruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740341\nModul: Pflichtmodul 6: Magistrale Arzneimittelherstellung
+  (10 ECTS-AP\; 7 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\n
+ Prüfer/in: Bernkop-Schnürch A.\, Ebert M.\, Fuchs P.\, Kali G.\, Keim S.
+ \, Kestler A.\, Kiechle M.\, Knoll A.\, Laffleur F.\, Lehner J.\, Molnar L
+ .\, Richter L.\, Schmidt M.\, Thome A.\nhttps://lfuonline.uibk.ac.at/publi
+ c/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=740341
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740341
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneimitteltherapiesicherheit endet in 3 Tag
- (en)
+DESCRIPTION:Anmeldung für UE Magistrale Arzneimittelherstellung\, Kurs A (
+ 4 Gruppen) endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneimitteltherapiesicherheit endet in 1 Tag
- (en)
+DESCRIPTION:Anmeldung für UE Magistrale Arzneimittelherstellung\, Kurs A (
+ 4 Gruppen) endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:60d36d7f509c660a2dfa@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270107T111500
-DTEND;TZID=Europe/Vienna:20270107T121500
-SUMMARY:Prüfung: VO Therapieindividualisierung in speziellen Patientinnen-
-  und Patientengruppen / personalisierte Arzneitherapie
-DESCRIPTION:LV-Nr. 740534\nModul: Wahmodul 1: Therapieindividualisierung in
-  speziellen Patientinnen- und Patientengruppen / personalisierte Arzneithe
- rapie (5 ECTS-AP\; 2\,5 SSt.)\n1. Prüfungstermin\nAnmeldung: 02.12.2026 0
- 0:00 – 03.01.2027 23:59\nPrüfer/in: Hochhold D.\, Kurzthaler I.\, Sonnl
- eitner-Heglmeier A.\, Weber F.\, Willis M.\nhttps://lfuonline.uibk.ac.at/p
- ublic/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740534
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740534
-CATEGORIES:Prüfung
-LOCATION:L.EG.220
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Therapieindividualisierung in speziellen Pa
- tientinnen- und Patientengruppen / personalisierte Arzneitherapie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:53c3bc384ee7b75a7dee@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270103T234400
-DTEND;TZID=Europe/Vienna:20270103T235900
-SUMMARY:Anmeldeschluss: VO Therapieindividualisierung in speziellen Patient
- innen- und Patientengruppen / personalisierte Arzneitherapie (Prüfung am 
- 07.01.2027)
-DESCRIPTION:Anmeldung möglich ab 02.12.2026 00:00 bis 03.01.2027 23:59 Uhr
- \nLV-Nr. 740534\nModul: Wahmodul 1: Therapieindividualisierung in speziell
- en Patientinnen- und Patientengruppen / personalisierte Arzneitherapie (5 
- ECTS-AP\; 2\,5 SSt.)\n1. Prüfungstermin\nAnmeldung: 02.12.2026 00:00 – 
- 03.01.2027 23:59\nPrüfer/in: Hochhold D.\, Kurzthaler I.\, Sonnleitner-He
- glmeier A.\, Weber F.\, Willis M.\nhttps://lfuonline.uibk.ac.at/public/lfu
- online_lv.details?sem_id_in=26W&lvnr_id_in=740534
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740534
+UID:c5f7c3120d2ad44e367c@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VO Arzneitherapie und klinische Pharmazie II
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740435\nModul: Pflichtmodul 7: Pharmakologie und Arzneitherapie I
+ I (10 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\
+ nPrüfer/in: Belkacemi A.\, Koschak A.\, Sartori S.\, Singewald N.\nhttps:
+ //lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&lvnr_id_i
+ n=740435
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740435
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Therapieindividualisierung in speziellen Pati
- entinnen- und Patientengruppen / personalisierte Arzneitherapie endet in 3
+DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie II end
+ et in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Arzneitherapie und klinische Pharmazie II end
+ et in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e67c0adb2fb1eacd5966@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270226T234400
+DTEND;TZID=Europe/Vienna:20270226T235900
+SUMMARY:Anmeldeschluss: VU Arzneitherapie und Medikationsmanagement (4 Grup
+ pen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 26.02.2027 23:59 Uhr
+ \nLV-Nr. 740530\nModul: Pflichtmodul 7: Pharmakologie und Arzneitherapie I
+ I (10 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 26.02.2027 23:59\
+ nPrüfer/in: Hochhold D.\, Schintler J.\nhttps://lfuonline.uibk.ac.at/publ
+ ic/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=740530
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740530
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VU Arzneitherapie und Medikationsmanagement (4 G
+ ruppen) endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VU Arzneitherapie und Medikationsmanagement (4 G
+ ruppen) endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1e27673ecd99f1463432@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VO Bioanalytische Methoden in der pharmazeutischen 
+ Chemie
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740137\nModul: Pflichtmodul 8: Chemische Diagnostik I (5 ECTS-AP\
+ ; 3 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\nPrüfer/in: C
+ ziferszky M.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem
+ _id_in=27S&lvnr_id_in=740137
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740137
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Bioanalytische Methoden in der pharmazeutisch
+ en Chemie endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Bioanalytische Methoden in der pharmazeutisch
+ en Chemie endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eca2b11520f6517581dc@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VO Methoden der chemischen Diagnostik
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740138\nModul: Pflichtmodul 8: Chemische Diagnostik I (5 ECTS-AP\
+ ; 3 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\nPrüfer/in: M
+ atuszczak B.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem
+ _id_in=27S&lvnr_id_in=740138
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740138
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Methoden der chemischen Diagnostik endet in 3
   Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Therapieindividualisierung in speziellen Pati
- entinnen- und Patientengruppen / personalisierte Arzneitherapie endet in 1
+DESCRIPTION:Anmeldung für VO Methoden der chemischen Diagnostik endet in 1
   Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:eede62826f4b1aaedd00@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270208T091500
-DTEND;TZID=Europe/Vienna:20270208T101500
-SUMMARY:Prüfung: VO Therapieindividualisierung in speziellen Patientinnen-
-  und Patientengruppen / personalisierte Arzneitherapie
-DESCRIPTION:LV-Nr. 740534\nModul: Wahmodul 1: Therapieindividualisierung in
-  speziellen Patientinnen- und Patientengruppen / personalisierte Arzneithe
- rapie (5 ECTS-AP\; 2\,5 SSt.)\n2. Prüfungstermin\nAnmeldung: 03.01.2027 0
- 0:00 – 04.02.2027 23:59\nPrüfer/in: Hochhold D.\, Kurzthaler I.\, Sonnl
- eitner-Heglmeier A.\, Weber F.\, Willis M.\nhttps://lfuonline.uibk.ac.at/p
- ublic/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740534
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740534
-CATEGORIES:Prüfung
-LOCATION:M.EG.180
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Therapieindividualisierung in speziellen Pa
- tientinnen- und Patientengruppen / personalisierte Arzneitherapie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b73733252c7981d07ce1@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270204T234400
-DTEND;TZID=Europe/Vienna:20270204T235900
-SUMMARY:Anmeldeschluss: VO Therapieindividualisierung in speziellen Patient
- innen- und Patientengruppen / personalisierte Arzneitherapie (Prüfung am 
- 08.02.2027)
-DESCRIPTION:Anmeldung möglich ab 03.01.2027 00:00 bis 04.02.2027 23:59 Uhr
- \nLV-Nr. 740534\nModul: Wahmodul 1: Therapieindividualisierung in speziell
- en Patientinnen- und Patientengruppen / personalisierte Arzneitherapie (5 
- ECTS-AP\; 2\,5 SSt.)\n2. Prüfungstermin\nAnmeldung: 03.01.2027 00:00 – 
- 04.02.2027 23:59\nPrüfer/in: Hochhold D.\, Kurzthaler I.\, Sonnleitner-He
- glmeier A.\, Weber F.\, Willis M.\nhttps://lfuonline.uibk.ac.at/public/lfu
- online_lv.details?sem_id_in=26W&lvnr_id_in=740534
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740534
+UID:10421b042d93b1bd3d7b@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: EX Pharmazeutische Forschung in der Industrie (2 Gr
+ uppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740071\nModul: Pflichtmodul 10: Pharmazeutische Praxis (2\,5 ECTS
+ -AP\; 2 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\nPrüfer/i
+ n: Ebert M.\, Kali G.\, Matuszczak B.\, Moser S.\nHinweis: Bitte beachten:
+  Falls Sie nur einen/einige Termine vom vorherigen Semester nachholen müs
+ sen\, bitte diese Info unbedingt bei der Anmeldung vermerken! Bei fehlende
+ r Anwesenheit erfolgt KEINE Beurteilung.\nhttps://lfuonline.uibk.ac.at/pub
+ lic/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=740071
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740071
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Therapieindividualisierung in speziellen Pati
- entinnen- und Patientengruppen / personalisierte Arzneitherapie endet in 3
-  Tag(en)
+DESCRIPTION:Anmeldung für EX Pharmazeutische Forschung in der Industrie (2
+  Gruppen) endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Therapieindividualisierung in speziellen Pati
- entinnen- und Patientengruppen / personalisierte Arzneitherapie endet in 1
-  Tag(en)
+DESCRIPTION:Anmeldung für EX Pharmazeutische Forschung in der Industrie (2
+  Gruppen) endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7772f9504373285fba1e@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270330T101500
-DTEND;TZID=Europe/Vienna:20270330T111500
-SUMMARY:Prüfung: VO Therapieindividualisierung in speziellen Patientinnen-
-  und Patientengruppen / personalisierte Arzneitherapie
-DESCRIPTION:LV-Nr. 740534\nModul: Wahmodul 1: Therapieindividualisierung in
-  speziellen Patientinnen- und Patientengruppen / personalisierte Arzneithe
- rapie (5 ECTS-AP\; 2\,5 SSt.)\n3. Prüfungstermin\nAnmeldung: 25.02.2027 0
- 0:00 – 26.03.2027 23:59\nPrüfer/in: Hochhold D.\, Kurzthaler I.\, Sonnl
- eitner-Heglmeier A.\, Weber F.\, Willis M.\nhttps://lfuonline.uibk.ac.at/p
- ublic/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740534
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740534
-CATEGORIES:Prüfung
-LOCATION:L.01.220
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Therapieindividualisierung in speziellen Pa
- tientinnen- und Patientengruppen / personalisierte Arzneitherapie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:3670035aeef134ab25db@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270326T234400
-DTEND;TZID=Europe/Vienna:20270326T235900
-SUMMARY:Anmeldeschluss: VO Therapieindividualisierung in speziellen Patient
- innen- und Patientengruppen / personalisierte Arzneitherapie (Prüfung am 
- 30.03.2027)
-DESCRIPTION:Anmeldung möglich ab 25.02.2027 00:00 bis 26.03.2027 23:59 Uhr
- \nLV-Nr. 740534\nModul: Wahmodul 1: Therapieindividualisierung in speziell
- en Patientinnen- und Patientengruppen / personalisierte Arzneitherapie (5 
- ECTS-AP\; 2\,5 SSt.)\n3. Prüfungstermin\nAnmeldung: 25.02.2027 00:00 – 
- 26.03.2027 23:59\nPrüfer/in: Hochhold D.\, Kurzthaler I.\, Sonnleitner-He
- glmeier A.\, Weber F.\, Willis M.\nhttps://lfuonline.uibk.ac.at/public/lfu
- online_lv.details?sem_id_in=26W&lvnr_id_in=740534
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740534
+UID:dbff3d6d3e6384afc470@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270226T234400
+DTEND;TZID=Europe/Vienna:20270226T235900
+SUMMARY:Anmeldeschluss: VU Wissenschaftliches Schreiben und Statistik
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 26.02.2027 23:59 Uhr
+ \nLV-Nr. 740070\nModul: Pflichtmodul 11: Einführung in das wissenschaftli
+ che Arbeiten (5 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 26.02.2
+ 027 23:59\nPrüfer/in: Tadic I.\nhttps://lfuonline.uibk.ac.at/public/lfuon
+ line_lv.details?sem_id_in=27S&lvnr_id_in=740070
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740070
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Therapieindividualisierung in speziellen Pati
- entinnen- und Patientengruppen / personalisierte Arzneitherapie endet in 3
-  Tag(en)
+DESCRIPTION:Anmeldung für VU Wissenschaftliches Schreiben und Statistik en
+ det in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Therapieindividualisierung in speziellen Pati
- entinnen- und Patientengruppen / personalisierte Arzneitherapie endet in 1
-  Tag(en)
+DESCRIPTION:Anmeldung für VU Wissenschaftliches Schreiben und Statistik en
+ det in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:346c0863c4d74051b375@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270126T100000
-DTEND;TZID=Europe/Vienna:20270126T120000
-SUMMARY:Prüfung: VU Analyse von Giften\, Drogen und Dopingsubstanzen
-DESCRIPTION:LV-Nr. 740237\nModul: Wahlmodul 2: Naturstoffanalytik (5 ECTS-A
- P\; 4 SSt.)\nPrüfung\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.de
- tails?sem_id_in=26W&lvnr_id_in=740237
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740237
-CATEGORIES:Prüfung
-LOCATION:Besprechungsraum 03K060 Besprechungsraum 03K060
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VU Analyse von Giften\, Drogen und Dopingsubst
- anzen
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:4b93571ec47ff43ad166@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270205T234400
-DTEND;TZID=Europe/Vienna:20270205T235900
-SUMMARY:Anmeldeschluss: VO Kosmetik
-DESCRIPTION:Anmeldung möglich ab 01.09.2026 00:00 bis 05.02.2027 23:59 Uhr
- \nLV-Nr. 740332\nModul: Wahlmodul 3: Kosmetik in der Pharmazie (5 ECTS-AP\
- ; 4 SSt.)\nAnmeldung: 01.09.2026 00:00 – 05.02.2027 23:59\nPrüfer/in: B
- ernkop-Schnürch A.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.deta
- ils?sem_id_in=26W&lvnr_id_in=740332
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740332
+UID:470e4503299cea115824@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: UE Arbeitstechniken (Pharmazeutische Chemie)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740133\nModul: Pflichtmodul 11: Einführung in das wissenschaftli
+ che Arbeiten (5 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2
+ 027 23:59\nPrüfer/in: Cziferszky M.\, Matuszczak B.\, Spetea M.\nhttps://
+ lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=
+ 740133
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740133
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Kosmetik endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für UE Arbeitstechniken (Pharmazeutische Chemie) end
+ et in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Kosmetik endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für UE Arbeitstechniken (Pharmazeutische Chemie) end
+ et in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c912dcdfcb334bac6d0f@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20261215T123000
-DTEND;TZID=Europe/Vienna:20261215T133000
-SUMMARY:Prüfung: VO Moderne synthetische Methoden
-DESCRIPTION:LV-Nr. 740135\nModul: Wahlmodul 4: Drug Design (5 ECTS-AP\; 3 S
- St.)\n1. Prüfungstermin\nAnmeldung: 28.10.2026 13:00 – 11.12.2026 23:59
- \nPrüfer/in: Cziferszky M.\, Waldhart C.\nhttps://lfuonline.uibk.ac.at/pu
- blic/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740135
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740135
-CATEGORIES:Prüfung
-LOCATION:M.EG.180
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Moderne synthetische Methoden
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f19b3ec689d87b91d34a@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20261211T234400
-DTEND;TZID=Europe/Vienna:20261211T235900
-SUMMARY:Anmeldeschluss: VO Moderne synthetische Methoden (Prüfung am 15.12
- .2026)
-DESCRIPTION:Anmeldung möglich ab 28.10.2026 13:00 bis 11.12.2026 23:59 Uhr
- \nLV-Nr. 740135\nModul: Wahlmodul 4: Drug Design (5 ECTS-AP\; 3 SSt.)\n1. 
- Prüfungstermin\nAnmeldung: 28.10.2026 13:00 – 11.12.2026 23:59\nPrüfer
- /in: Cziferszky M.\, Waldhart C.\nhttps://lfuonline.uibk.ac.at/public/lfuo
- nline_lv.details?sem_id_in=26W&lvnr_id_in=740135
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740135
+UID:0550fa4e1e5503d27acd@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: SE Neue Forschungsergebnisse (Pharmazeutische Chemi
+ e)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740134\nModul: Pflichtmodul 11: Einführung in das wissenschaftli
+ che Arbeiten (5 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2
+ 027 23:59\nPrüfer/in: Cziferszky M.\, Matuszczak B.\, Spetea M.\nhttps://
+ lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=
+ 740134
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740134
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Moderne synthetische Methoden endet in 3 Tag(
- en)
+DESCRIPTION:Anmeldung für SE Neue Forschungsergebnisse (Pharmazeutische Ch
+ emie) endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Moderne synthetische Methoden endet in 1 Tag(
- en)
+DESCRIPTION:Anmeldung für SE Neue Forschungsergebnisse (Pharmazeutische Ch
+ emie) endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9aa3417824bc1db1c598@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270203T150000
-DTEND;TZID=Europe/Vienna:20270203T170000
-SUMMARY:Prüfung: VO Advanced Therapy Medicinal Products (ATMPs)\, einschli
- eßlich Gen- und Stammzelltherapie
-DESCRIPTION:LV-Nr. 740433\nModul: Wahlmodul 5: Neue Therapien (5 ECTS-AP\; 
- 2\,5 SSt.)\n1. Prüfungstermin\nAnmeldung: 03.01.2027 00:00 – 01.02.2027
-  23:59\nPrüfer/in: Tuluc P.\nHinweis: 1. Prüfungstermin\nhttps://lfuonli
- ne.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740433
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740433
-CATEGORIES:Prüfung
-LOCATION:L.EG.200
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Advanced Therapy Medicinal Products (ATMPs)
- \, einschließlich Gen- und Stammzelltherapie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f917d776cddba757f0a7@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270201T234400
-DTEND;TZID=Europe/Vienna:20270201T235900
-SUMMARY:Anmeldeschluss: VO Advanced Therapy Medicinal Products (ATMPs)\, ei
- nschließlich Gen- und Stammzelltherapie (Prüfung am 03.02.2027)
-DESCRIPTION:Anmeldung möglich ab 03.01.2027 00:00 bis 01.02.2027 23:59 Uhr
- \nLV-Nr. 740433\nModul: Wahlmodul 5: Neue Therapien (5 ECTS-AP\; 2\,5 SSt.
- )\n1. Prüfungstermin\nAnmeldung: 03.01.2027 00:00 – 01.02.2027 23:59\nP
- rüfer/in: Tuluc P.\nHinweis: 1. Prüfungstermin\nhttps://lfuonline.uibk.a
- c.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740433
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740433
+UID:87f7c2f5a516c493b33e@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: UE Arbeitstechniken (Pharmakognosie)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740233\nModul: Pflichtmodul 11: Einführung in das wissenschaftli
+ che Arbeiten (5 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2
+ 027 23:59\nPrüfer/in: Hammerle F.\, Karg C.\, Schwaiger S.\nhttps://lfuon
+ line.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=74023
+ 3
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740233
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Advanced Therapy Medicinal Products (ATMPs)\,
-  einschließlich Gen- und Stammzelltherapie endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für UE Arbeitstechniken (Pharmakognosie) endet in 3 
+ Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Advanced Therapy Medicinal Products (ATMPs)\,
-  einschließlich Gen- und Stammzelltherapie endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für UE Arbeitstechniken (Pharmakognosie) endet in 1 
+ Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f02095cb55ad1cc2160a@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270224T150000
-DTEND;TZID=Europe/Vienna:20270224T170000
-SUMMARY:Prüfung: VO Advanced Therapy Medicinal Products (ATMPs)\, einschli
- eßlich Gen- und Stammzelltherapie
-DESCRIPTION:LV-Nr. 740433\nModul: Wahlmodul 5: Neue Therapien (5 ECTS-AP\; 
- 2\,5 SSt.)\n2. Prüfungstermin\nAnmeldung: 24.01.2027 00:00 – 22.02.2027
-  23:59\nPrüfer/in: Tuluc P.\nHinweis: 2. Prüfungstermin\nhttps://lfuonli
- ne.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740433
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740433
-CATEGORIES:Prüfung
-LOCATION:L.EG.200
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Advanced Therapy Medicinal Products (ATMPs)
- \, einschließlich Gen- und Stammzelltherapie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:918e06ff97a37718c96e@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270222T234400
-DTEND;TZID=Europe/Vienna:20270222T235900
-SUMMARY:Anmeldeschluss: VO Advanced Therapy Medicinal Products (ATMPs)\, ei
- nschließlich Gen- und Stammzelltherapie (Prüfung am 24.02.2027)
-DESCRIPTION:Anmeldung möglich ab 24.01.2027 00:00 bis 22.02.2027 23:59 Uhr
- \nLV-Nr. 740433\nModul: Wahlmodul 5: Neue Therapien (5 ECTS-AP\; 2\,5 SSt.
- )\n2. Prüfungstermin\nAnmeldung: 24.01.2027 00:00 – 22.02.2027 23:59\nP
- rüfer/in: Tuluc P.\nHinweis: 2. Prüfungstermin\nhttps://lfuonline.uibk.a
- c.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740433
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740433
+UID:4b37b61bac9f910e4dc3@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: SE Neue Forschungsergebnisse (Pharmakognosie)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740234\nModul: Pflichtmodul 11: Einführung in das wissenschaftli
+ che Arbeiten (5 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2
+ 027 23:59\nPrüfer/in: Moser S.\nhttps://lfuonline.uibk.ac.at/public/lfuon
+ line_lv.details?sem_id_in=27S&lvnr_id_in=740234
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740234
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Advanced Therapy Medicinal Products (ATMPs)\,
-  einschließlich Gen- und Stammzelltherapie endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für SE Neue Forschungsergebnisse (Pharmakognosie) en
+ det in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Advanced Therapy Medicinal Products (ATMPs)\,
-  einschließlich Gen- und Stammzelltherapie endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für SE Neue Forschungsergebnisse (Pharmakognosie) en
+ det in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:79d45413698f4be74a9c@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270628T150000
-DTEND;TZID=Europe/Vienna:20270628T170000
-SUMMARY:Prüfung: VO Advanced Therapy Medicinal Products (ATMPs)\, einschli
- eßlich Gen- und Stammzelltherapie
-DESCRIPTION:LV-Nr. 740433\nModul: Wahlmodul 5: Neue Therapien (5 ECTS-AP\; 
- 2\,5 SSt.)\n3. Prüfungstermin\nAnmeldung: 28.05.2027 00:00 – 25.06.2027
-  08:00\nPrüfer/in: Tuluc P.\nHinweis: 3. Prüfungstermin\nhttps://lfuonli
- ne.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740433
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740433
-CATEGORIES:Prüfung
-LOCATION:L.EG.200
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Advanced Therapy Medicinal Products (ATMPs)
- \, einschließlich Gen- und Stammzelltherapie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6e9488ab4c323c08cfd4@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270625T074500
-DTEND;TZID=Europe/Vienna:20270625T080000
-SUMMARY:Anmeldeschluss: VO Advanced Therapy Medicinal Products (ATMPs)\, ei
- nschließlich Gen- und Stammzelltherapie (Prüfung am 28.06.2027)
-DESCRIPTION:Anmeldung möglich ab 28.05.2027 00:00 bis 25.06.2027 08:00 Uhr
- \nLV-Nr. 740433\nModul: Wahlmodul 5: Neue Therapien (5 ECTS-AP\; 2\,5 SSt.
- )\n3. Prüfungstermin\nAnmeldung: 28.05.2027 00:00 – 25.06.2027 08:00\nP
- rüfer/in: Tuluc P.\nHinweis: 3. Prüfungstermin\nhttps://lfuonline.uibk.a
- c.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740433
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740433
+UID:a2e5a90e1c68f78d2e32@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270227T234400
+DTEND;TZID=Europe/Vienna:20270227T235900
+SUMMARY:Anmeldeschluss: UE Arbeitstechniken (Pharmazeutische Technologie)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 27.02.2027 23:59 Uhr
+ \nLV-Nr. 740330\nModul: Pflichtmodul 11: Einführung in das wissenschaftli
+ che Arbeiten (5 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 27.02.2
+ 027 23:59\nPrüfer/in: Ebert M.\, Kali G.\nhttps://lfuonline.uibk.ac.at/pu
+ blic/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=740330
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740330
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Advanced Therapy Medicinal Products (ATMPs)\,
-  einschließlich Gen- und Stammzelltherapie endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für UE Arbeitstechniken (Pharmazeutische Technologie
+ ) endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Advanced Therapy Medicinal Products (ATMPs)\,
-  einschließlich Gen- und Stammzelltherapie endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für UE Arbeitstechniken (Pharmazeutische Technologie
+ ) endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7d2308c3e1648e579de5@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270927T150000
-DTEND;TZID=Europe/Vienna:20270927T163000
-SUMMARY:Prüfung: VO Advanced Therapy Medicinal Products (ATMPs)\, einschli
- eßlich Gen- und Stammzelltherapie
-DESCRIPTION:LV-Nr. 740433\nModul: Wahlmodul 5: Neue Therapien (5 ECTS-AP\; 
- 2\,5 SSt.)\nAnmeldung: 27.08.2027 00:00 – 24.09.2027 08:00\nPrüfer/in: 
- Tuluc P.\nHinweis: 4. Prüfungstermin\nhttps://lfuonline.uibk.ac.at/public
- /lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740433
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740433
-CATEGORIES:Prüfung
-LOCATION:L.EG.200
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Advanced Therapy Medicinal Products (ATMPs)
- \, einschließlich Gen- und Stammzelltherapie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bceeeda74cb830a13117@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270924T074500
-DTEND;TZID=Europe/Vienna:20270924T080000
-SUMMARY:Anmeldeschluss: VO Advanced Therapy Medicinal Products (ATMPs)\, ei
- nschließlich Gen- und Stammzelltherapie (Prüfung am 27.09.2027)
-DESCRIPTION:Anmeldung möglich ab 27.08.2027 00:00 bis 24.09.2027 08:00 Uhr
- \nLV-Nr. 740433\nModul: Wahlmodul 5: Neue Therapien (5 ECTS-AP\; 2\,5 SSt.
- )\nAnmeldung: 27.08.2027 00:00 – 24.09.2027 08:00\nPrüfer/in: Tuluc P.\
- nHinweis: 4. Prüfungstermin\nhttps://lfuonline.uibk.ac.at/public/lfuonlin
- e_lv.details?sem_id_in=26W&lvnr_id_in=740433
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740433
+UID:e91620a892867cc9ff9d@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: SE Neue Forschungsergebnisse (Pharmazeutische Techn
+ ologie)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740331\nModul: Pflichtmodul 11: Einführung in das wissenschaftli
+ che Arbeiten (5 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2
+ 027 23:59\nPrüfer/in: Bernkop-Schnürch A.\, Kali G.\nhttps://lfuonline.u
+ ibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=740331
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740331
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Advanced Therapy Medicinal Products (ATMPs)\,
-  einschließlich Gen- und Stammzelltherapie endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für SE Neue Forschungsergebnisse (Pharmazeutische Te
+ chnologie) endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Advanced Therapy Medicinal Products (ATMPs)\,
-  einschließlich Gen- und Stammzelltherapie endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für SE Neue Forschungsergebnisse (Pharmazeutische Te
+ chnologie) endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:da53f1d39b2116fe2dfb@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20261109T234400
-DTEND;TZID=Europe/Vienna:20261109T235900
-SUMMARY:Anmeldeschluss: VO Industrielle Forschung und Produktentwicklung
-DESCRIPTION:Anmeldung möglich ab 01.09.2026 00:00 bis 09.11.2026 23:59 Uhr
- \nLV-Nr. 740335\nModul: Wahlmodul 7: Vertiefende Aspekte der pharmazeutisc
- hen Technologie (5 ECTS-AP\; 4 SSt.)\nAnmeldung: 01.09.2026 00:00 – 09.1
- 1.2026 23:59\nPrüfer/in: Braun D.\nhttps://lfuonline.uibk.ac.at/public/lf
- uonline_lv.details?sem_id_in=26W&lvnr_id_in=740335
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740335
+UID:5d6d5aa80b970c6fe250@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: UE Arbeitstechniken (Pharmakologie & Toxikologie)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740431\nModul: Pflichtmodul 11: Einführung in das wissenschaftli
+ che Arbeiten (5 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2
+ 027 23:59\nPrüfer/in: Koschak A.\nhttps://lfuonline.uibk.ac.at/public/lfu
+ online_lv.details?sem_id_in=27S&lvnr_id_in=740431
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740431
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Industrielle Forschung und Produktentwicklung
-  endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für UE Arbeitstechniken (Pharmakologie & Toxikologie
+ ) endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Industrielle Forschung und Produktentwicklung
-  endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für UE Arbeitstechniken (Pharmakologie & Toxikologie
+ ) endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9bd8530e53ef1c11dc87@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270128T160000
-DTEND;TZID=Europe/Vienna:20270128T180000
-SUMMARY:Prüfung: VO Industrielle Forschung und Produktentwicklung
-DESCRIPTION:LV-Nr. 740335\nModul: Wahlmodul 7: Vertiefende Aspekte der phar
- mazeutischen Technologie (5 ECTS-AP\; 4 SSt.)\nAnmeldung: 07.01.2027 00:00
-  – 25.01.2027 23:59\nPrüfer/in: Braun D.\nhttps://lfuonline.uibk.ac.at/
- public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740335
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740335
-CATEGORIES:Prüfung
-LOCATION:SR 30136\, JMH
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Industrielle Forschung und Produktentwicklu
- ng
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fdaaf62b0653eba70a12@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270125T234400
-DTEND;TZID=Europe/Vienna:20270125T235900
-SUMMARY:Anmeldeschluss: VO Industrielle Forschung und Produktentwicklung (P
- rüfung am 28.01.2027)
-DESCRIPTION:Anmeldung möglich ab 07.01.2027 00:00 bis 25.01.2027 23:59 Uhr
- \nLV-Nr. 740335\nModul: Wahlmodul 7: Vertiefende Aspekte der pharmazeutisc
- hen Technologie (5 ECTS-AP\; 4 SSt.)\nAnmeldung: 07.01.2027 00:00 – 25.0
- 1.2027 23:59\nPrüfer/in: Braun D.\nhttps://lfuonline.uibk.ac.at/public/lf
- uonline_lv.details?sem_id_in=26W&lvnr_id_in=740335
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740335
+UID:9caf1546d0ea9319e241@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: SE Neue Forschungsergebnisse (Pharmakologie & Toxik
+ ologie)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740432\nModul: Pflichtmodul 11: Einführung in das wissenschaftli
+ che Arbeiten (5 ECTS-AP\; 5 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2
+ 027 23:59\nPrüfer/in: Ganglberger M.\nhttps://lfuonline.uibk.ac.at/public
+ /lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=740432
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740432
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Industrielle Forschung und Produktentwicklung
-  endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für SE Neue Forschungsergebnisse (Pharmakologie & To
+ xikologie) endet in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Industrielle Forschung und Produktentwicklung
-  endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für SE Neue Forschungsergebnisse (Pharmakologie & To
+ xikologie) endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:232a1b3008a0f54c187d@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270205T234400
-DTEND;TZID=Europe/Vienna:20270205T235900
-SUMMARY:Anmeldeschluss: VO Polymere in der Biomedizin
-DESCRIPTION:Anmeldung möglich ab 01.09.2026 00:00 bis 05.02.2027 23:59 Uhr
- \nLV-Nr. 740336\nModul: Wahlmodul 10: Polymere Hilfsstoffe (5 ECTS-AP\, 4 
- SSt.)\nAnmeldung: 01.09.2026 00:00 – 05.02.2027 23:59\nPrüfer/in: Kali 
- G.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W
- &lvnr_id_in=740336
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740336
+UID:8e44c524155675e95355@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270226T234400
+DTEND;TZID=Europe/Vienna:20270226T235900
+SUMMARY:Anmeldeschluss: SE Arzneimitteltherapiesicherheit (5 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 26.02.2027 23:59 Uhr
+ \nLV-Nr. 740532\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
+ 4 SSt.)\nAnmeldung: 01.02.2027 00:00 – 26.02.2027 23:59\nPrüfer/in: Hoc
+ hhold D.\, Weidmann A.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.d
+ etails?sem_id_in=27S&lvnr_id_in=740532
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740532
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Polymere in der Biomedizin endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für SE Arzneimitteltherapiesicherheit (5 Gruppen) en
+ det in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Polymere in der Biomedizin endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für SE Arzneimitteltherapiesicherheit (5 Gruppen) en
+ det in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:730459c17f7b0fedcfe7@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270112T090000
-DTEND;TZID=Europe/Vienna:20270112T103000
-SUMMARY:Prüfung: VO Polymere in der Biomedizin
-DESCRIPTION:LV-Nr. 740336\nModul: Wahlmodul 10: Polymere Hilfsstoffe (5 ECT
- S-AP\, 4 SSt.)\nAnmeldung: 14.12.2026 00:00 – 08.01.2027 23:59\nPrüfer/
- in: Kali G.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_
- id_in=26W&lvnr_id_in=740336
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740336
-CATEGORIES:Prüfung
-LOCATION:L.04.183
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Polymere in der Biomedizin
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b5bd65fbbe0f39c5d7e9@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270108T234400
-DTEND;TZID=Europe/Vienna:20270108T235900
-SUMMARY:Anmeldeschluss: VO Polymere in der Biomedizin (Prüfung am 12.01.20
- 27)
-DESCRIPTION:Anmeldung möglich ab 14.12.2026 00:00 bis 08.01.2027 23:59 Uhr
- \nLV-Nr. 740336\nModul: Wahlmodul 10: Polymere Hilfsstoffe (5 ECTS-AP\, 4 
- SSt.)\nAnmeldung: 14.12.2026 00:00 – 08.01.2027 23:59\nPrüfer/in: Kali 
- G.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W
- &lvnr_id_in=740336
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740336
+UID:493cd9c7849b436a6ce9@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270226T234400
+DTEND;TZID=Europe/Vienna:20270226T235900
+SUMMARY:Anmeldeschluss: SE Arzneimitteltherapiesicherheit (5 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 26.02.2027 23:59 Uhr
+ \nLV-Nr. 740532\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
+ 4 SSt.)\nAnmeldung: 01.02.2027 00:00 – 26.02.2027 23:59\nPrüfer/in: Hoc
+ hhold D.\, Weidmann A.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.d
+ etails?sem_id_in=27S&lvnr_id_in=740532
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740532
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Polymere in der Biomedizin endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für SE Arzneimitteltherapiesicherheit (5 Gruppen) en
+ det in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Polymere in der Biomedizin endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für SE Arzneimitteltherapiesicherheit (5 Gruppen) en
+ det in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fa9570981a8dc33a8afc@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270126T090000
-DTEND;TZID=Europe/Vienna:20270126T103000
-SUMMARY:Prüfung: VO Polymere in der Biomedizin
-DESCRIPTION:LV-Nr. 740336\nModul: Wahlmodul 10: Polymere Hilfsstoffe (5 ECT
- S-AP\, 4 SSt.)\nAnmeldung: 21.12.2026 00:00 – 11.01.2027 23:59\nPrüfer/
- in: Kali G.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_
- id_in=26W&lvnr_id_in=740336
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740336
-CATEGORIES:Prüfung
-LOCATION:L.04.183
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Polymere in der Biomedizin
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e9b79693e762fdf1a22b@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270111T234400
-DTEND;TZID=Europe/Vienna:20270111T235900
-SUMMARY:Anmeldeschluss: VO Polymere in der Biomedizin (Prüfung am 26.01.20
- 27)
-DESCRIPTION:Anmeldung möglich ab 21.12.2026 00:00 bis 11.01.2027 23:59 Uhr
- \nLV-Nr. 740336\nModul: Wahlmodul 10: Polymere Hilfsstoffe (5 ECTS-AP\, 4 
- SSt.)\nAnmeldung: 21.12.2026 00:00 – 11.01.2027 23:59\nPrüfer/in: Kali 
- G.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W
- &lvnr_id_in=740336
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740336
+UID:11dd720dc91ffce078bc@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270226T234400
+DTEND;TZID=Europe/Vienna:20270226T235900
+SUMMARY:Anmeldeschluss: SE Arzneimitteltherapiesicherheit (5 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 26.02.2027 23:59 Uhr
+ \nLV-Nr. 740532\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
+ 4 SSt.)\nAnmeldung: 01.02.2027 00:00 – 26.02.2027 23:59\nPrüfer/in: Hoc
+ hhold D.\, Weidmann A.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.d
+ etails?sem_id_in=27S&lvnr_id_in=740532
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740532
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Polymere in der Biomedizin endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für SE Arzneimitteltherapiesicherheit (5 Gruppen) en
+ det in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Polymere in der Biomedizin endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für SE Arzneimitteltherapiesicherheit (5 Gruppen) en
+ det in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:de2e379fa0da3221f336@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270129T090000
-DTEND;TZID=Europe/Vienna:20270129T103000
-SUMMARY:Prüfung: VO Polymere in der Biomedizin
-DESCRIPTION:LV-Nr. 740336\nModul: Wahlmodul 10: Polymere Hilfsstoffe (5 ECT
- S-AP\, 4 SSt.)\nAnmeldung: 28.12.2026 00:00 – 27.01.2027 23:59\nPrüfer/
- in: Kali G.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_
- id_in=26W&lvnr_id_in=740336
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740336
-CATEGORIES:Prüfung
-LOCATION:L.EG.070
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Polymere in der Biomedizin
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9213c6b077a01f242736@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270127T234400
-DTEND;TZID=Europe/Vienna:20270127T235900
-SUMMARY:Anmeldeschluss: VO Polymere in der Biomedizin (Prüfung am 29.01.20
- 27)
-DESCRIPTION:Anmeldung möglich ab 28.12.2026 00:00 bis 27.01.2027 23:59 Uhr
- \nLV-Nr. 740336\nModul: Wahlmodul 10: Polymere Hilfsstoffe (5 ECTS-AP\, 4 
- SSt.)\nAnmeldung: 28.12.2026 00:00 – 27.01.2027 23:59\nPrüfer/in: Kali 
- G.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W
- &lvnr_id_in=740336
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740336
+UID:ee947afd7c01eb486c3b@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270226T234400
+DTEND;TZID=Europe/Vienna:20270226T235900
+SUMMARY:Anmeldeschluss: SE Arzneimitteltherapiesicherheit (5 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 26.02.2027 23:59 Uhr
+ \nLV-Nr. 740532\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
+ 4 SSt.)\nAnmeldung: 01.02.2027 00:00 – 26.02.2027 23:59\nPrüfer/in: Hoc
+ hhold D.\, Weidmann A.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.d
+ etails?sem_id_in=27S&lvnr_id_in=740532
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740532
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Polymere in der Biomedizin endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für SE Arzneimitteltherapiesicherheit (5 Gruppen) en
+ det in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Polymere in der Biomedizin endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für SE Arzneimitteltherapiesicherheit (5 Gruppen) en
+ det in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f426b19fbc5a97d1d29a@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270107T111500
-DTEND;TZID=Europe/Vienna:20270107T121500
-SUMMARY:Prüfung: VO Arzneitherapeutische Aspekte in der Krankenhauspharmaz
- ie
-DESCRIPTION:LV-Nr. 740536\nModul: Wahlmodul 12: Krankenhaus- und Radiopharm
- azie (5 ECTS-AP\, 3\,5 SSt.)\n1. Prüfungstermin\nAnmeldung: 09.12.2026 15
- :40 – 03.01.2027 23:59\nPrüfer/in: Fritsche G.\, Gitterle J.\, Hochhold
-  D.\, Hotter F.\, Hubmann I.\, Jeske M.\, Langebner T.\, Mair S.\, Munz M.
- \, Sonnleitner-Heglmeier A.\, Steindl-Schönhuber T.\nhttps://lfuonline.ui
- bk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740536
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740536
-CATEGORIES:Prüfung
-LOCATION:L.EG.220
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneitherapeutische Aspekte in der Kranken
- hauspharmazie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6076ae7f2382766fdcb3@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270103T234400
-DTEND;TZID=Europe/Vienna:20270103T235900
-SUMMARY:Anmeldeschluss: VO Arzneitherapeutische Aspekte in der Krankenhausp
- harmazie (Prüfung am 07.01.2027)
-DESCRIPTION:Anmeldung möglich ab 09.12.2026 15:40 bis 03.01.2027 23:59 Uhr
- \nLV-Nr. 740536\nModul: Wahlmodul 12: Krankenhaus- und Radiopharmazie (5 E
- CTS-AP\, 3\,5 SSt.)\n1. Prüfungstermin\nAnmeldung: 09.12.2026 15:40 – 0
- 3.01.2027 23:59\nPrüfer/in: Fritsche G.\, Gitterle J.\, Hochhold D.\, Hot
- ter F.\, Hubmann I.\, Jeske M.\, Langebner T.\, Mair S.\, Munz M.\, Sonnle
- itner-Heglmeier A.\, Steindl-Schönhuber T.\nhttps://lfuonline.uibk.ac.at/
- public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740536
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740536
+UID:a1c5e6b0d645d71b92f8@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270226T234400
+DTEND;TZID=Europe/Vienna:20270226T235900
+SUMMARY:Anmeldeschluss: UE Arzneimitteltherapiesicherheit (4 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 26.02.2027 23:59 Uhr
+ \nLV-Nr. 740533\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
+ 4 SSt.)\nAnmeldung: 01.02.2027 00:00 – 26.02.2027 23:59\nPrüfer/in: Hoc
+ hhold D.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_
+ in=27S&lvnr_id_in=740533
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740533
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapeutische Aspekte in der Krankenha
- uspharmazie endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für UE Arzneimitteltherapiesicherheit (4 Gruppen) en
+ det in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapeutische Aspekte in der Krankenha
- uspharmazie endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für UE Arzneimitteltherapiesicherheit (4 Gruppen) en
+ det in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bdacb5cd5cad33891648@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270208T091500
-DTEND;TZID=Europe/Vienna:20270208T101500
-SUMMARY:Prüfung: VO Arzneitherapeutische Aspekte in der Krankenhauspharmaz
- ie
-DESCRIPTION:LV-Nr. 740536\nModul: Wahlmodul 12: Krankenhaus- und Radiopharm
- azie (5 ECTS-AP\, 3\,5 SSt.)\n2. Prüfungstermin\nAnmeldung: 03.01.2027 00
- :00 – 04.02.2027 23:59\nPrüfer/in: Fritsche G.\, Gitterle J.\, Hochhold
-  D.\, Hotter F.\, Hubmann I.\, Jeske M.\, Langebner T.\, Mair S.\, Munz M.
- \, Sonnleitner-Heglmeier A.\, Steindl-Schönhuber T.\nhttps://lfuonline.ui
- bk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740536
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740536
-CATEGORIES:Prüfung
-LOCATION:M.EG.180
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneitherapeutische Aspekte in der Kranken
- hauspharmazie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:5ee554058c5dc169b824@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270204T234400
-DTEND;TZID=Europe/Vienna:20270204T235900
-SUMMARY:Anmeldeschluss: VO Arzneitherapeutische Aspekte in der Krankenhausp
- harmazie (Prüfung am 08.02.2027)
-DESCRIPTION:Anmeldung möglich ab 03.01.2027 00:00 bis 04.02.2027 23:59 Uhr
- \nLV-Nr. 740536\nModul: Wahlmodul 12: Krankenhaus- und Radiopharmazie (5 E
- CTS-AP\, 3\,5 SSt.)\n2. Prüfungstermin\nAnmeldung: 03.01.2027 00:00 – 0
- 4.02.2027 23:59\nPrüfer/in: Fritsche G.\, Gitterle J.\, Hochhold D.\, Hot
- ter F.\, Hubmann I.\, Jeske M.\, Langebner T.\, Mair S.\, Munz M.\, Sonnle
- itner-Heglmeier A.\, Steindl-Schönhuber T.\nhttps://lfuonline.uibk.ac.at/
- public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740536
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740536
+UID:1a402905960cab270974@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270226T234400
+DTEND;TZID=Europe/Vienna:20270226T235900
+SUMMARY:Anmeldeschluss: UE Arzneimitteltherapiesicherheit (4 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 26.02.2027 23:59 Uhr
+ \nLV-Nr. 740533\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
+ 4 SSt.)\nAnmeldung: 01.02.2027 00:00 – 26.02.2027 23:59\nPrüfer/in: Hoc
+ hhold D.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_
+ in=27S&lvnr_id_in=740533
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740533
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapeutische Aspekte in der Krankenha
- uspharmazie endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für UE Arzneimitteltherapiesicherheit (4 Gruppen) en
+ det in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapeutische Aspekte in der Krankenha
- uspharmazie endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für UE Arzneimitteltherapiesicherheit (4 Gruppen) en
+ det in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4db5399887181e1cacad@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270330T101500
-DTEND;TZID=Europe/Vienna:20270330T111500
-SUMMARY:Prüfung: VO Arzneitherapeutische Aspekte in der Krankenhauspharmaz
- ie
-DESCRIPTION:LV-Nr. 740536\nModul: Wahlmodul 12: Krankenhaus- und Radiopharm
- azie (5 ECTS-AP\, 3\,5 SSt.)\n3. Prüfungstermin\nAnmeldung: 25.02.2027 00
- :00 – 26.03.2027 23:59\nPrüfer/in: Fritsche G.\, Gitterle J.\, Hochhold
-  D.\, Hotter F.\, Hubmann I.\, Jeske M.\, Langebner T.\, Mair S.\, Munz M.
- \, Sonnleitner-Heglmeier A.\, Steindl-Schönhuber T.\nhttps://lfuonline.ui
- bk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740536
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740536
-CATEGORIES:Prüfung
-LOCATION:L.01.220
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Arzneitherapeutische Aspekte in der Kranken
- hauspharmazie
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:361f9aecf2c4ec9cb486@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270326T234400
-DTEND;TZID=Europe/Vienna:20270326T235900
-SUMMARY:Anmeldeschluss: VO Arzneitherapeutische Aspekte in der Krankenhausp
- harmazie (Prüfung am 30.03.2027)
-DESCRIPTION:Anmeldung möglich ab 25.02.2027 00:00 bis 26.03.2027 23:59 Uhr
- \nLV-Nr. 740536\nModul: Wahlmodul 12: Krankenhaus- und Radiopharmazie (5 E
- CTS-AP\, 3\,5 SSt.)\n3. Prüfungstermin\nAnmeldung: 25.02.2027 00:00 – 2
- 6.03.2027 23:59\nPrüfer/in: Fritsche G.\, Gitterle J.\, Hochhold D.\, Hot
- ter F.\, Hubmann I.\, Jeske M.\, Langebner T.\, Mair S.\, Munz M.\, Sonnle
- itner-Heglmeier A.\, Steindl-Schönhuber T.\nhttps://lfuonline.uibk.ac.at/
- public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740536
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740536
+UID:8a602facb4a729bbde91@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270226T234400
+DTEND;TZID=Europe/Vienna:20270226T235900
+SUMMARY:Anmeldeschluss: UE Arzneimitteltherapiesicherheit (4 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 26.02.2027 23:59 Uhr
+ \nLV-Nr. 740533\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
+ 4 SSt.)\nAnmeldung: 01.02.2027 00:00 – 26.02.2027 23:59\nPrüfer/in: Hoc
+ hhold D.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_
+ in=27S&lvnr_id_in=740533
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740533
 CATEGORIES:Anmeldung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapeutische Aspekte in der Krankenha
- uspharmazie endet in 3 Tag(en)
+DESCRIPTION:Anmeldung für UE Arzneimitteltherapiesicherheit (4 Gruppen) en
+ det in 3 Tag(en)
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anmeldung für VO Arzneitherapeutische Aspekte in der Krankenha
- uspharmazie endet in 1 Tag(en)
+DESCRIPTION:Anmeldung für UE Arzneimitteltherapiesicherheit (4 Gruppen) en
+ det in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f70aca8cd5fc6abdb2e2@pharmazie-pruefungstermine
-DTSTAMP:20270101T143904Z
-DTSTART;TZID=Europe/Vienna:20270201T103000
-DTEND;TZID=Europe/Vienna:20270201T113000
-SUMMARY:Prüfung: VO Radiopharmazie
-DESCRIPTION:LV-Nr. 740537\nModul: Wahlmodul 12: Krankenhaus- und Radiopharm
- azie (5 ECTS-AP\, 3\,5 SSt.)\n1. Prüfungstermin\nhttps://lfuonline.uibk.a
- c.at/public/lfuonline_lv.details?sem_id_in=26W&lvnr_id_in=740537
-URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=26W&
- lvnr_id_in=740537
-CATEGORIES:Prüfung
-LOCATION:L.EG.220 L.EG.220
+UID:b099db60555a8fbeadd2@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270226T234400
+DTEND;TZID=Europe/Vienna:20270226T235900
+SUMMARY:Anmeldeschluss: UE Arzneimitteltherapiesicherheit (4 Gruppen)
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 26.02.2027 23:59 Uhr
+ \nLV-Nr. 740533\nModul: Pflichtmodul 12: Klinische Pharmazie (5 ECTS-AP\; 
+ 4 SSt.)\nAnmeldung: 01.02.2027 00:00 – 26.02.2027 23:59\nPrüfer/in: Hoc
+ hhold D.\nhttps://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_
+ in=27S&lvnr_id_in=740533
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740533
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Morgen: Prüfung VO Radiopharmazie
+DESCRIPTION:Anmeldung für UE Arzneimitteltherapiesicherheit (4 Gruppen) en
+ det in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für UE Arzneimitteltherapiesicherheit (4 Gruppen) en
+ det in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d79b7738eac0ca37c65a@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VU Spezielle Darreichungsformen und Medizinprodukte
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740344\nModul: Wahlmodul 7: Vertiefende Aspekte der pharmazeutisc
+ hen Technologie (5 ECTS-AP\; 4 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.0
+ 2.2027 23:59\nPrüfer/in: Kali G.\, Richter L.\nhttps://lfuonline.uibk.ac.
+ at/public/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=740344
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740344
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VU Spezielle Darreichungsformen und Medizinprodu
+ kte endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VU Spezielle Darreichungsformen und Medizinprodu
+ kte endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:676796fe0235327c0cba@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VO Entwicklung und Wirkung von Antitumorwirkstoffen
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740139\nModul: Wahlmodul 8: Experimentelle Krebs- Chemotherapie (
+ 5 ECTS-AP\; 3 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\nPr
+ üfer/in: Bernkop-Schnürch A.\nhttps://lfuonline.uibk.ac.at/public/lfuonl
+ ine_lv.details?sem_id_in=27S&lvnr_id_in=740139
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740139
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Entwicklung und Wirkung von Antitumorwirkstof
+ fen endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Entwicklung und Wirkung von Antitumorwirkstof
+ fen endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f78af318aa27b378d115@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: UE In vitro-Testung und Analytik von etablierten un
+ d potenziellen Antitumorwirkstoffen
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740140\nModul: Wahlmodul 8: Experimentelle Krebs- Chemotherapie (
+ 5 ECTS-AP\; 3 SSt.)\nAnmeldung: 01.02.2027 00:00 – 21.02.2027 23:59\nPr
+ üfer/in: Bernkop-Schnürch A.\nhttps://lfuonline.uibk.ac.at/public/lfuonl
+ ine_lv.details?sem_id_in=27S&lvnr_id_in=740140
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740140
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für UE In vitro-Testung und Analytik von etablierten
+  und potenziellen Antitumorwirkstoffen endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für UE In vitro-Testung und Analytik von etablierten
+  und potenziellen Antitumorwirkstoffen endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:87ae25582a7e7dd35438@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VO Einführung in Computerunterstützte Methoden in
+  der Wirkstoffforschung
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740141\nModul: Wahlmodul 11: Computerunterstützte Methoden in de
+ r Wirkstoffforschung (5 ECTS-AP\, 3 SSt.)\nAnmeldung: 01.02.2027 00:00 –
+  21.02.2027 23:59\nPrüfer/in: Kaserer T.\nhttps://lfuonline.uibk.ac.at/pu
+ blic/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=740141
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740141
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Einführung in Computerunterstützte Methoden
+  in der Wirkstoffforschung endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VO Einführung in Computerunterstützte Methoden
+  in der Wirkstoffforschung endet in 1 Tag(en)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fad6a36919d10293982e@pharmazie-pruefungstermine
+DTSTAMP:20270102T131040Z
+DTSTART;TZID=Europe/Vienna:20270221T234400
+DTEND;TZID=Europe/Vienna:20270221T235900
+SUMMARY:Anmeldeschluss: VU Anwendung von Computerunterstützten Methoden in
+  der Wirkstoffforschung
+DESCRIPTION:Anmeldung möglich ab 01.02.2027 00:00 bis 21.02.2027 23:59 Uhr
+ \nLV-Nr. 740142\nModul: Wahlmodul 11: Computerunterstützte Methoden in de
+ r Wirkstoffforschung (5 ECTS-AP\, 3 SSt.)\nAnmeldung: 01.02.2027 00:00 –
+  21.02.2027 23:59\nPrüfer/in: Kaserer T.\nhttps://lfuonline.uibk.ac.at/pu
+ blic/lfuonline_lv.details?sem_id_in=27S&lvnr_id_in=740142
+URL:https://lfuonline.uibk.ac.at/public/lfuonline_lv.details?sem_id_in=27S&
+ lvnr_id_in=740142
+CATEGORIES:Anmeldung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VU Anwendung von Computerunterstützten Methoden
+  in der Wirkstoffforschung endet in 3 Tag(en)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anmeldung für VU Anwendung von Computerunterstützten Methoden
+  in der Wirkstoffforschung endet in 1 Tag(en)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
